@@ -158,7 +158,8 @@ const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8',
 async function staticFile(req,res,url){
  if(!['GET','HEAD'].includes(req.method))throw err(405,'不支持的请求方法。');
  let decoded;try{decoded=decodeURIComponent(url.pathname);}catch{throw err(400,'无效路径。');}
- const file=path.resolve(root,'.'+(decoded==='/'?'/index.html':decoded));
+ const page=decoded==='/'?'/index.html':(decoded==='/studio'||decoded==='/studio/')?'/studio/index.html':decoded;
+ const file=path.resolve(root,'.'+page);
  if(!file.startsWith(root+path.sep))throw err(404,'页面不存在。');
  const ext=path.extname(file);
  if(!Object.hasOwn(mime,ext))throw err(404,'页面不存在。');

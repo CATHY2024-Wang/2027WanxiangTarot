@@ -44,3 +44,7 @@ API 只由后端调用。未配置时不发生模型调用；模型错误或输�
 - 当前为本地开发版本，不代表公开托管或已通过商业合规审核。
 
 视觉设计请见 [视觉规范](docs/visual-design.md)，验收见 [独立测试报告](docs/qa.md)。
+
+## 视觉研究（V0.2）
+
+启动后访问 `/studio/index.html`，比较 4 组×4 套设计和牌面试样。研究 Skill 与来源清单见 [设计研究](docs/design-skills/README.md)。

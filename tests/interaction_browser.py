@@ -23,11 +23,14 @@ def wait_for_idle(page):
     expect(page.locator('.status.loading')).to_have_count(0,timeout=20000)
 def select_one(page):
     f=form(page,'spread');expect(f).to_be_visible(timeout=20000)
-    f.locator("input[name='spreadId'][value='single']").check()
+    option=f.locator("input[name='spreadId'][value='single']")
+    if not option.is_visible(): f.locator(".spread-alternatives summary").click()
+    option.check()
     f.locator("button[type='submit']").click()
     expect(btn(page,'choose-random')).to_be_visible(timeout=20000)
     btn(page,'choose-random').click();btn(page,'confirm-draw').click()
     expect(btn(page,'reveal')).to_be_visible(timeout=20000)
+    page.locator("button[data-action='reveal'].primary").click()
     page.locator("button[data-action='reveal'].primary").click()
     expect(page.locator('.result-panel')).to_be_visible(timeout=20000)
 def test(browser):

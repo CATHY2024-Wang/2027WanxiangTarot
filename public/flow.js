@@ -3,10 +3,10 @@
  * orientations, and locked draws. This controller owns selection/reveal only.
  */
 export const TOPICS = [
-  {id:'relationship',label:'感情',description:'感受、联系与相处',questions:['这段关系值得我继续投入吗？','未来伴侣可能呈现怎样的特质？','我可以怎样理解最近的暧昧互动？']},
-  {id:'future',label:'近期未来',description:'变化、机会与方向',questions:['接下来一个月，我可以关注什么机会？','最近有什么值得我留意的变化？','新阶段开始，我可以怎样准备？']},
-  {id:'choice',label:'选择困惑',description:'梳理选项，找到自己的标准',questions:['面对这件事，我可以从哪些角度考虑？','面对学业或工作的选择，我该关注什么？','我怎样看清自己真正重视的事情？']},
-  {id:'self',label:'自我探索',description:'内在感受与成长',questions:['此刻我最需要看见或照顾自己什么？','我有哪些容易忽视的资源？','我如何更好地面对当下的不确定？']}
+  {id:'relationship',label:'感情',description:'暧昧、分手、相处',questions:['这段感情，我还要继续吗？','未来的伴侣，会是什么样的人？','我们关系忽近忽远，我该怎么办？']},
+  {id:'future',label:'近期变化',description:'工作、学习、生活的变化',questions:['接下来一个月，有什么值得我留意？','最近做什么比较有机会？','新的环境让我不安，怎样准备？']},
+  {id:'choice',label:'难做的决定',description:'去留、两难、重新开始',questions:['面对这个选择，我该坚持还是换条路？','工作和生活的选择，我该看重什么？','我为什么迟迟拿不定主意？']},
+  {id:'self',label:'自己',description:'疲惫、迷茫、想重新振作',questions:['我为什么总觉得自己不够好？','最近有点累，我最需要什么？','我想走出现在的状态，可以从哪里开始？']}
 ];
 
 const spread = (id,name,slots,description,mode='A/B') => ({id,name,label:name,slots,description,mode});

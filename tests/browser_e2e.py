@@ -31,12 +31,14 @@ def wait_ready(page, locator):
 def spread(page, spread_id):
     f=form(page,"spread")
     wait_ready(page,f)
-    f.locator(f"input[name='spreadId'][value='{spread_id}']").check()
+    option=f.locator(f"input[name='spreadId'][value='{spread_id}']")
+    if not option.is_visible(): f.locator(".spread-alternatives summary").click()
+    option.check()
     f.locator("button[type='submit']").click()
     wait_ready(page,btn(page,"confirm-draw"))
 
 def reveal(page,n):
-    for _ in range(n):
+    for _ in range(n+1):
         # The last enabled reveal control is the primary CTA; card button also allows this.
         page.locator("button[data-action='reveal'].primary").click()
     wait_ready(page,page.locator(".result-panel"))
@@ -111,7 +113,8 @@ def path_b(browser):
     page=context.new_page(); errors=monitor(page)
     page.goto(BASE,wait_until="networkidle")
     screenshot(page,"desktop-home")
-    btn(page,"start-b").click(); f=form(page,"profile"); wait_ready(page,f)
+    btn(page,"start-b").click(); wait_ready(page,btn(page,"skip-profile"))
+    page.locator(".profile-details summary").click(); f=form(page,"profile"); wait_ready(page,f)
     f.locator("[name='nickname']").fill("测试访客")
     f.locator("[name='birthDate']").fill("2000-01-15")
     f.locator("[name='birthCity']").fill("北京")
