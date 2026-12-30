@@ -1,24 +1,33 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="mucha">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#100f20">
+<meta name="theme-color" content="#f4efe6">
 <title>万象塔罗 · 抽牌与咨询</title>
 <meta name="description" content="选一个想问的问题，自己抽牌，或与 AI 咨询师聊聊。">
 <link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/theme-base.css">
+<link rel="stylesheet" href="/src/styles/themes/stardew.css">
+<link rel="stylesheet" href="/src/styles/themes/mucha.css">
+<link rel="stylesheet" href="/src/styles/themes/woodcut.css">
+<link rel="stylesheet" href="/src/styles/themes/riso.css">
+<link rel="stylesheet" href="/src/styles/themes/animation.css">
+<link rel="stylesheet" href="/src/styles/ritual.css">
 </head>
 <body>
 <div id="app" class="app-shell">
 <header class="topbar">
 <button type="button" class="brand" data-action="home" aria-label="万象塔罗首页"><span class="brand-mark" aria-hidden="true">✶</span><span>万象<span class="brand-accent">塔罗</span></span></button>
-<nav class="nav" aria-label="主导航"><button type="button" class="btn ghost" data-action="home">首页</button><button type="button" class="btn ghost" data-action="privacy">我的</button></nav>
+<nav class="nav" aria-label="主导航"><label class="theme-control" for="theme-select"><span>画风</span><select id="theme-select" aria-label="视觉主题"><option value="stardew">田园像素</option><option value="mucha" selected>新艺术</option><option value="woodcut">古典木刻</option><option value="riso">孔版印刷</option><option value="animation">手绘动画</option></select></label><button type="button" class="btn ghost" data-action="home">首页</button><button type="button" class="btn ghost" data-action="privacy">我的</button></nav>
 </header>
 <main id="main" class="main" tabindex="-1" aria-live="polite"></main>
 <footer class="site-footer">万象塔罗 · 传统象征与自我探索 · 解读不代表事实预测 · <a href="/studio/index.html">设计方案</a></footer>
 </div>
 <noscript>请开启 JavaScript 以使用万象塔罗。</noscript>
 <script src="/art.js"></script>
+<script type="module" src="/theme.js"></script>
 <script type="module" src="/app.js"></script>
 </body>
 </html>

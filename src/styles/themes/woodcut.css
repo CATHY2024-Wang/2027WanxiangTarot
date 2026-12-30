@@ -1,0 +1,834 @@
+/* Woodcut / The Printer's Night, designed for the actual product screens.
+   Source palette: paper + black ink + grayscale only. No jewel gradients,
+   rounded modern containers, or drop shadows. All rules theme-contained. */
+html[data-theme='woodcut']{
+ color-scheme:light;
+ --bg:#f5efdf;
+ --bg-deep:#e1d9c7;
+ --surface:#faf6eb;
+ --surface-high:#f0eadb;
+ --surface-soft:#f5efdf;
+ --line:#716e63;
+ --line-gold:#151511;
+ --text:#151511;
+ --muted:#3e3d35;
+ --quiet:#59564c;
+ --gold:#151511;
+ --gold-dark:#39372d;
+ --lavender:#151511;
+ --sage:#24241d;
+ --serif:"Noto Serif SC","Noto Serif CJK SC","Songti SC","STSong",Georgia,serif;
+ --sans:"Noto Sans SC","Noto Sans CJK SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+ --radius:0;
+ --shadow:none;
+ --max-width:1050px;
+}
+html[data-theme='woodcut'] body{
+ color:#151511;
+ background-color:#f5efdf;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140' viewBox='0 0 140 140'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.76' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23grain)' opacity='.12'/%3E%3C/svg%3E");
+ font-family:var(--serif);
+ line-height:1.78;
+}
+html[data-theme='woodcut'] body:before{display:none}
+html[data-theme='woodcut'] *,
+html[data-theme='woodcut'] *:before,
+html[data-theme='woodcut'] *:after{
+ border-radius:0!important;
+ box-shadow:none!important;
+}
+html[data-theme='woodcut'] ::selection{background:#151511;color:#f5efdf}
+html[data-theme='woodcut'] :focus-visible{outline:2px dashed #151511;outline-offset:3px}
+html[data-theme='woodcut'] h1,
+html[data-theme='woodcut'] h2,
+html[data-theme='woodcut'] h3{
+ font-family:var(--serif);
+ font-weight:800;
+ letter-spacing:.08em;
+ color:#151511;
+ line-height:1.3;
+}
+html[data-theme='woodcut'] h1{font-size:clamp(32px,5.3vw,58px)}
+html[data-theme='woodcut'] small,
+html[data-theme='woodcut'] label,
+html[data-theme='woodcut'] .muted{color:#3e3d35}
+html[data-theme='woodcut'] a{color:#151511}
+html[data-theme='woodcut'] .topbar{
+ background:#f5efdf;
+ border-block:5px double #151511;
+ backdrop-filter:none;
+ padding-block:9px;
+ min-height:64px;
+}
+html[data-theme='woodcut'] .brand{
+ font-weight:900;
+ letter-spacing:.16em;
+ text-decoration:none;
+ color:#151511;
+}
+html[data-theme='woodcut'] .brand-mark{
+ background:#151511;
+ color:#f5efdf;
+ border:3px double #f5efdf;
+ font-size:22px;
+}
+html[data-theme='woodcut'] .nav .btn{
+ border:0;
+ color:#151511;
+ padding:8px 12px;
+ font-weight:700;
+ min-height:44px;
+ background:transparent;
+}
+html[data-theme='woodcut'] .nav .btn:hover{background:#151511;color:#f5efdf}
+html[data-theme='woodcut'] .theme-select,
+html[data-theme='woodcut'] [data-theme-control]{
+ background:#f5efdf;
+ color:#151511;
+ border:1px solid #151511;
+ min-height:39px;
+}
+html[data-theme='woodcut'] #main{
+ width:min(100% - 36px,var(--max-width));
+ padding-block:22px 40px;
+}
+html[data-theme='woodcut'] .hero{
+ padding:clamp(18px,3.3vw,30px);
+ border:5px double #151511;
+ background:transparent;
+ display:grid;
+ grid-template-columns:minmax(0,1fr) minmax(240px,42%);
+ align-items:center;
+ gap:16px;
+}
+html[data-theme='woodcut'] .hero-copy{
+ grid-column:1;
+ grid-row:1;
+ padding:8px 0;
+ z-index:1;
+}
+html[data-theme='woodcut'] .hero-copy h1{
+ font-weight:900;
+ line-height:1.2;
+ letter-spacing:.075em;
+}
+html[data-theme='woodcut'] .hero-copy p{
+ font-family:var(--sans);
+ font-size:15px;
+ line-height:1.85;
+ color:#3e3d35;
+ margin-bottom:0;
+}
+html[data-theme='woodcut'] .hero-art{
+ position:static;
+ grid-column:2;
+ grid-row:1;
+ transform:none;
+ opacity:1;
+ width:100%;
+ max-width:100%;
+ z-index:0;
+}
+html[data-theme='woodcut'] .hero-art svg{width:100%;height:auto;display:block}
+html[data-theme='woodcut'] .hero+.section-header{
+ border-bottom:4px double #151511;
+ padding:8px 0;
+ margin:22px 0 13px;
+}
+html[data-theme='woodcut'] .section-header h2{
+ font-size:20px;
+ letter-spacing:.14em;
+}
+html[data-theme='woodcut'] .mode-grid{
+ gap:15px;
+ margin-bottom:18px;
+}
+html[data-theme='woodcut'] .mode-card{
+ background:#f5efdf;
+ border:4px double #151511;
+ color:#151511;
+ padding:clamp(18px,2.6vw,26px);
+ min-height:200px;
+ position:relative;
+}
+html[data-theme='woodcut'] .mode-card:before{
+ content:"I.";
+ position:absolute;
+ left:20px;
+ top:9px;
+ font-family:Georgia,serif;
+ font-size:11px;
+ font-weight:bold;
+ letter-spacing:.2em;
+}
+html[data-theme='woodcut'] .mode-card:nth-child(2):before{content:"II."}
+html[data-theme='woodcut'] .mode-card:after,
+html[data-theme='woodcut'] .mode-card:nth-child(2):after{
+ display:none;
+}
+html[data-theme='woodcut'] .mode-card:nth-child(2){
+ background:#f5efdf;
+ border-color:#151511;
+}
+html[data-theme='woodcut'] .mode-card:hover{
+ background:#e4dece;
+ color:#151511;
+ border-color:#151511;
+}
+html[data-theme='woodcut'] .mode-card h2{
+ color:#151511;
+ font-size:clamp(23px,2.8vw,33px);
+ margin-top:13px;
+}
+html[data-theme='woodcut'] .mode-card p{
+ color:#3e3d35;
+ font-family:var(--sans);
+ line-height:1.75;
+ font-size:14px;
+}
+html[data-theme='woodcut'] .mode-meta{font-size:11px;color:#3e3d35}
+html[data-theme='woodcut'] .mode-card .mode-art,
+html[data-theme='woodcut'] .mode-b .mode-art{
+ border:3px double #151511;
+ background:#f5efdf;
+ width:74px;
+ height:74px;
+ top:18px;
+ right:18px;
+ opacity:1;
+}
+html[data-theme='woodcut'] .mode-art:before,
+html[data-theme='woodcut'] .mode-art:after{
+ content:"";
+ position:absolute;
+ width:7px;
+ height:7px;
+ background:#151511;
+ bottom:5px;
+}
+html[data-theme='woodcut'] .mode-art:before{left:5px}
+html[data-theme='woodcut'] .mode-art:after{right:5px}
+html[data-theme='woodcut'] .mode-glyph,
+html[data-theme='woodcut'] .mode-b .mode-glyph{color:#151511}
+html[data-theme='woodcut'] .mode-card .mode-link,
+html[data-theme='woodcut'] .mode-b .mode-link{
+ color:#f5efdf;
+ background:#151511;
+ border:1px solid #151511;
+ padding:8px 12px;
+ font-weight:800;
+ margin-top:14px;
+ letter-spacing:.08em;
+}
+html[data-theme='woodcut'] .panel{
+ border:5px double #151511;
+ background:#faf6eb;
+ color:#151511;
+ padding:clamp(16px,3vw,28px);
+}
+html[data-theme='woodcut'] .panel .section-header{
+ border-bottom:4px double #151511;
+ padding-bottom:11px;
+ margin-bottom:15px;
+}
+html[data-theme='woodcut'] .panel .section-header h1{
+ font-size:clamp(25px,4vw,40px);
+ line-height:1.35;
+}
+html[data-theme='woodcut'] .stepper{
+ gap:5px;
+ color:#59564c;
+ border-bottom:1px solid #716e63;
+ padding:0 0 10px;
+ margin-bottom:19px;
+}
+html[data-theme='woodcut'] .stepper li{
+ color:#3e3d35;
+ min-height:37px;
+ gap:3px;
+ border-top:1px solid #716e63;
+}
+html[data-theme='woodcut'] .stepper li>span{
+ border:1px solid #151511;
+ color:#151511;
+ background:#f5efdf;
+ font-family:Georgia,serif;
+ font-weight:800;
+}
+html[data-theme='woodcut'] .stepper li.active>span,
+html[data-theme='woodcut'] .stepper li.done>span{
+ background:#151511;
+ color:#f5efdf;
+ border-color:#151511;
+}
+html[data-theme='woodcut'] .stepper li.active{
+ color:#151511;
+ border-top:3px double #151511;
+ font-weight:800;
+}
+html[data-theme='woodcut'] .topic-grid{gap:9px}
+html[data-theme='woodcut'] .topic-card{
+ padding:13px;
+ border:1px solid #716e63;
+ background:#f5efdf;
+ color:#151511;
+ align-items:stretch;
+ justify-content:flex-start;
+}
+html[data-theme='woodcut'] .topic-card .topic-icon{font-size:23px;color:#151511;align-self:flex-start}
+html[data-theme='woodcut'] .topic-card h3{border-bottom:1px solid #716e63;padding-bottom:5px;margin-bottom:3px;font-weight:800}
+html[data-theme='woodcut'] .topic-card p{font-family:var(--sans);font-size:12px;color:#3e3d35}
+html[data-theme='woodcut'] .topic-card .chip,
+html[data-theme='woodcut'] .chips .chip,
+html[data-theme='woodcut'] .chip,
+html[data-theme='woodcut'] .badge{
+ border:1px solid #716e63;
+ color:#151511;
+ background:#faf6eb;
+ font-size:13px;
+}
+html[data-theme='woodcut'] .topic-card .chip:hover,
+html[data-theme='woodcut'] .chip:hover{
+ color:#f5efdf;
+ background:#151511;
+ border-color:#151511;
+}
+html[data-theme='woodcut'] .btn{
+ color:#151511;
+ background:#f5efdf;
+ border:1px solid #151511;
+ font-family:var(--serif);
+ font-weight:800;
+ min-height:46px;
+ padding:10px 16px;
+}
+html[data-theme='woodcut'] .btn.primary{
+ background:#151511;
+ color:#fffdf4;
+ border:3px double #f5efdf;
+ outline:1px solid #151511;
+ outline-offset:1px;
+}
+html[data-theme='woodcut'] .btn.primary:hover{
+ background:#38372e;
+ filter:none;
+ transform:none;
+ color:#fffdf4;
+}
+html[data-theme='woodcut'] .btn.secondary,
+html[data-theme='woodcut'] .btn.ghost{
+ color:#151511;
+ border:1px solid #151511;
+ background:#f5efdf;
+}
+html[data-theme='woodcut'] .btn.secondary:hover,
+html[data-theme='woodcut'] .btn.ghost:hover{
+ background:#ded8c8;
+ color:#151511;
+ filter:none;
+ transform:none;
+}
+html[data-theme='woodcut'] button:disabled,
+html[data-theme='woodcut'] .btn:disabled{
+ opacity:.6;
+ color:#59564c;
+ background:#e4dece;
+ border-color:#716e63;
+}
+html[data-theme='woodcut'] input,
+html[data-theme='woodcut'] select,
+html[data-theme='woodcut'] textarea{
+ color:#151511;
+ background:#fffdf4;
+ border:1px solid #716e63;
+ font-family:var(--sans);
+}
+html[data-theme='woodcut'] input::placeholder,
+html[data-theme='woodcut'] textarea::placeholder{color:#59564c}
+html[data-theme='woodcut'] input:focus,
+html[data-theme='woodcut'] textarea:focus,
+html[data-theme='woodcut'] select:focus{outline:2px solid #151511;outline-offset:1px;border-color:#151511}
+html[data-theme='woodcut'] input:is([type='radio'],[type='checkbox']){accent-color:#151511}
+html[data-theme='woodcut'] .composer{
+ background:#f0eadb;
+ border:3px double #151511;
+ backdrop-filter:none;
+}
+html[data-theme='woodcut'] .composer textarea,
+html[data-theme='woodcut'] .composer input{
+ border:1px solid #716e63;
+ background:#fffdf4;
+ color:#151511;
+}
+html[data-theme='woodcut'] .composer .btn{
+ margin:2px;
+}
+html[data-theme='woodcut'] .message{
+ background:#f5efdf;
+ color:#151511;
+ border:1px solid #716e63;
+ font-family:var(--sans);
+}
+html[data-theme='woodcut'] .message.assistant{
+ border-left:4px double #151511;
+}
+html[data-theme='woodcut'] .message.user{
+ border-right:4px double #151511;
+ background:#e3ddcf;
+ color:#151511;
+}
+html[data-theme='woodcut'] .message-content p{color:#151511}
+html[data-theme='woodcut'] details{
+ border:1px solid #716e63;
+ padding:10px 13px;
+ background:#f5efdf;
+ color:#3e3d35;
+}
+html[data-theme='woodcut'] details summary{
+ color:#151511;
+ font-weight:800;
+}
+html[data-theme='woodcut'] .spread-card{
+ border:1px solid #716e63;
+ background:#f5efdf;
+ color:#151511;
+}
+html[data-theme='woodcut'] .spread-card:has(input:checked){
+ border:4px double #151511;
+ background:#e3ddcf;
+}
+html[data-theme='woodcut'] .spread-card small,
+html[data-theme='woodcut'] .spread-slots>span{
+ background:#fffdf4;
+ border-color:#716e63;
+ color:#151511;
+}
+html[data-theme='woodcut'] .spread-slots i{color:#151511;font-family:Georgia,serif;font-weight:bold}
+html[data-theme='woodcut'] .privacy-note,
+html[data-theme='woodcut'] .status,
+html[data-theme='woodcut'] .disclaimer{
+ border:1px dotted #716e63;
+ color:#3e3d35;
+ background:#f5efdf;
+ font-family:var(--sans);
+}
+html[data-theme='woodcut'] .status.error,
+html[data-theme='woodcut'] .error{
+ color:#151511;
+ background:#fffdf4;
+ border:2px solid #151511;
+ font-weight:800;
+}
+html[data-theme='woodcut'] .status.error:before{content:"!";font-family:Georgia,serif}
+html[data-theme='woodcut'] .deck-stage{
+ background:#faf6eb;
+ border:5px double #151511;
+ margin-inline:auto;
+}
+html[data-theme='woodcut'] .deck-stage:before{display:none}
+html[data-theme='woodcut'] .card-fan{
+ border:4px double #151511;
+ background:
+ repeating-linear-gradient(45deg,#1515110e 0 1px,transparent 1px 6px),
+ #e6dfcf;
+ scrollbar-color:#151511 #e6dfcf;
+}
+html[data-theme='woodcut'] .tarot-card{
+ width:clamp(73px,18vw,108px);
+ border:1px solid #151511;
+ color:#151511;
+ background:#f5efdf;
+ aspect-ratio:160 / 260;
+}
+html[data-theme='woodcut'] .tarot-card svg{
+ object-fit:contain;
+ height:100%;
+ width:100%;
+}
+html[data-theme='woodcut'] .tarot-card .woodcut-svg{
+ width:100%;
+ height:100%;
+ display:block;
+}
+html[data-theme='woodcut'] .tarot-card.is-selected,
+html[data-theme='woodcut'] .tarot-card[aria-pressed='true']{
+ outline:2px solid #151511;
+ outline-offset:3px;
+ border-color:#151511!important;
+}
+html[data-theme='woodcut'] .tarot-card:hover{border-color:#151511}
+html[data-theme='woodcut'] .tarot-card.is-revealed,
+html[data-theme='woodcut'] .tarot-card.is-revealed:disabled{
+ opacity:1;
+ background:#f5efdf;
+ color:#151511;
+}
+html[data-theme='woodcut'] .slot-placeholder,
+html[data-theme='woodcut'] .tarot-card.mini .slot-placeholder{
+ border:1px dashed #716e63;
+ background:#fffdf4;
+ aspect-ratio:160 / 260;
+ color:#151511;
+ font-weight:bold;
+}
+html[data-theme='woodcut'] .card-reading,
+html[data-theme='woodcut'] .result-card,
+html[data-theme='woodcut'] .reflection,
+html[data-theme='woodcut'] .summary-line{
+ background:#f5efdf;
+ border:1px solid #716e63;
+ color:#151511;
+}
+html[data-theme='woodcut'] .result-card h2,
+html[data-theme='woodcut'] .result-card h3{
+ color:#151511;
+}
+html[data-theme='woodcut'] .reflection,
+html[data-theme='woodcut'] .summary-line{
+ border-left:4px double #151511;
+}
+html[data-theme='woodcut'] .chart-data>div{
+ border:1px solid #716e63;
+ background:#fffdf4;
+}
+html[data-theme='woodcut'] .chart-data dt,
+html[data-theme='woodcut'] .chart-data dd,
+html[data-theme='woodcut'] .reading-overall,
+html[data-theme='woodcut'] .eyebrow{color:#151511}
+html[data-theme='woodcut'] .card-reading .tarot-card{
+ aspect-ratio:160 / 260;
+ width:clamp(80px,18vw,126px);
+}
+html[data-theme='woodcut'] .site-footer{
+ border-top:4px double #151511;
+ color:#3e3d35;
+ background:#f5efdf;
+ font-family:var(--sans);
+}
+html[data-theme='woodcut'] .spinner{
+ border-color:#716e63;
+ border-top-color:#151511;
+ animation:none;
+ border-style:double;
+}
+@media(max-width:720px){
+ html[data-theme='woodcut'] #main{width:calc(100% - 24px);padding-top:12px}
+ html[data-theme='woodcut'] .hero{grid-template-columns:minmax(0,1fr) minmax(85px,39%);gap:8px;padding:12px}
+ html[data-theme='woodcut'] .hero h1{font-size:clamp(25px,6.4vw,36px);letter-spacing:0}
+ html[data-theme='woodcut'] .hero-copy p{font-size:12px;line-height:1.55}
+ html[data-theme='woodcut'] .hero-copy{padding:2px 0}
+ html[data-theme='woodcut'] .mode-grid{gap:10px}
+ html[data-theme='woodcut'] .mode-card{min-height:unset;padding:12px 15px 11px}
+ html[data-theme='woodcut'] .mode-card:before{left:14px;top:6px}
+ html[data-theme='woodcut'] .mode-card h2{margin-top:10px;font-size:25px}
+ html[data-theme='woodcut'] .mode-card p{font-size:13px;padding-right:53px;margin-bottom:8px}
+ html[data-theme='woodcut'] .mode-card .mode-art,html[data-theme='woodcut'] .mode-b .mode-art{width:58px;height:58px;right:12px;top:17px}
+ html[data-theme='woodcut'] .mode-card .mode-link{margin-top:10px;padding:6px 10px}
+ html[data-theme='woodcut'] .panel{padding:13px}
+ html[data-theme='woodcut'] .topbar{padding:8px 12px;gap:8px}
+ html[data-theme='woodcut'] .nav .btn{padding:6px 8px}
+ html[data-theme='woodcut'] .brand{font-size:17px;gap:6px}
+ html[data-theme='woodcut'] .brand-mark{width:31px;height:31px}
+ html[data-theme='woodcut'] .deck-stage{padding:10px}
+ html[data-theme='woodcut'] .card-fan{padding-inline:9px;border-width:3px}
+}
+@media(max-width:410px){
+ html[data-theme='woodcut'] .hero{grid-template-columns:1fr;gap:6px}
+ html[data-theme='woodcut'] .hero-copy{grid-column:1;grid-row:1}
+ html[data-theme='woodcut'] .hero-art{grid-column:1;grid-row:2;width:76%;max-width:214px;justify-self:center}
+ html[data-theme='woodcut'] .hero h1 br{display:none}
+ html[data-theme='woodcut'] .hero h1{font-size:26px;margin:0 0 7px}
+ html[data-theme='woodcut'] .hero-copy p{font-size:12px}
+ html[data-theme='woodcut'] .mode-meta{font-size:10px}
+ html[data-theme='woodcut'] .nav{gap:3px}
+}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme='woodcut'] *{transition:none!important;animation:none!important}
+}
+
+/* V2: printing-press hierarchy: sparse double rules, more white around dense engravings. */
+html[data-theme='woodcut']{--serif:"Spectral","Noto Serif CJK SC",Georgia,serif;}
+html[data-theme='woodcut'] .hero{border:4px double #151511;}
+html[data-theme='woodcut'] .hero-art{padding:5px;background:#f5efdf;}
+html[data-theme='woodcut'] .mode-card{border:3px double #151511;}
+html[data-theme='woodcut'] .mode-card:nth-child(2){border:3px double #151511;}
+html[data-theme='woodcut'] .mode-card .mode-link{border-top:1px solid currentColor;}
+html[data-theme='woodcut'] .result-panel .card-reading{padding:18px;border-width:1px;}
+@media(max-width:410px){html[data-theme='woodcut'] .hero-art{max-width:232px;width:71%;padding:3px;}html[data-theme='woodcut'] .mode-card{padding:14px 14px 12px;}}
+/* V3: antique intaglio prints occupy the full illustrated interior.
+   Preserve SVG framing and keep fine linework visible at phone scale. */
+html[data-theme='woodcut'] .woodcut-intaglio{
+ image-rendering:auto;
+}
+html[data-theme='woodcut'] .hero{
+ grid-template-columns:minmax(0,1fr) minmax(290px,47%);
+ align-items:stretch;
+}
+html[data-theme='woodcut'] .hero-copy{
+ align-self:center;
+}
+html[data-theme='woodcut'] .hero-art{
+ align-self:center;
+ padding:0;
+ background:transparent;
+}
+html[data-theme='woodcut'] .reveal-grid .woodcut-svg{
+ width:100%;
+ height:100%;
+}
+html[data-theme='woodcut'] .result-panel .card-reading .tarot-card{
+ width:clamp(105px,24vw,168px);
+}
+@media(max-width:720px){
+ html[data-theme='woodcut'] .hero{grid-template-columns:minmax(0,1fr) minmax(90px,44%)}
+ html[data-theme='woodcut'] .result-panel .card-reading .tarot-card{width:clamp(100px,30vw,138px)}
+}
+@media(max-width:410px){
+ html[data-theme='woodcut'] .hero{grid-template-columns:1fr}
+ html[data-theme='woodcut'] .hero-art{width:90%;max-width:285px}
+}
+/* A real alpha-bearing intaglio printer's seal; never a solid filled icon. */
+html[data-theme='woodcut'] .mode-card .mode-art,
+html[data-theme='woodcut'] .mode-b .mode-art{
+ background:#f5efdf url('/assets/woodcut/ui-seal.png') center/86% 86% no-repeat;
+ border-color:#151511;
+}
+html[data-theme='woodcut'] .mode-b .mode-art{
+ background-size:74% 74%;
+}
+html[data-theme='woodcut'] .mode-art .mode-glyph,
+html[data-theme='woodcut'] .mode-art .mode-stars{
+ color:transparent;
+}
+html[data-theme='woodcut'] .mode-art:before,
+html[data-theme='woodcut'] .mode-art:after{display:none}
+html[data-theme='woodcut'] .btn.primary:not(.ritual-seal-action):after{
+ content:"";
+ width:17px;
+ height:17px;
+ flex:none;
+ background:url('/assets/woodcut/ui-seal.png') center/contain no-repeat;
+ filter:invert(1);
+}
+/* ImageGen paper sample cropped from the actual laid-paper reference for natural tactile grain. */
+html[data-theme='woodcut'] body{
+ background-color:#f5efdf;
+ background-image:linear-gradient(#f5efdfbd,#f5efdfbd),url('/assets/woodcut/paper.webp');
+ background-size:auto,180px 180px;
+}
+
+/* V3 independent art audit: an antiquarian printed folio, not stacked generic bordered cards.
+   Keep high-contrast black type and small engraved marginalia, while simplifying frame pressure. */
+html[data-theme="woodcut"] .hero {
+ border:1px solid #49443b;
+ padding:clamp(18px,2.7vw,35px);
+ grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+ gap:clamp(12px,2vw,32px);
+ background:linear-gradient(90deg,#f5efdfb3,transparent 68%);
+ position:relative;
+}
+html[data-theme="woodcut"] .hero::before {
+ content:'';
+ position:absolute;
+ inset:6px;
+ border:1px solid #50483a66;
+ pointer-events:none;
+}
+html[data-theme="woodcut"] .hero-copy {
+ position:relative;
+ padding-block:12px;
+}
+html[data-theme="woodcut"] .hero-copy::before {
+ content:"FOLIO I · 印谱";
+ display:block;
+ font:700 11px/1.2 Georgia,serif;
+ letter-spacing:.24em;
+ border-bottom:1px solid #6b6453;
+ padding-bottom:10px;
+ margin-bottom:18px;
+ color:#5c5240;
+ max-width:85%;
+}
+html[data-theme="woodcut"] .hero-copy h1{
+ font-size:clamp(37px,4.8vw,58px);
+ letter-spacing:.06em;
+ font-weight:800;
+}
+html[data-theme="woodcut"] .hero-art{
+ max-width:100%;
+}
+html[data-theme="woodcut"] .hero-art svg{
+ width:100%;
+ max-width:none;
+ max-height:none;
+}
+html[data-theme="woodcut"] .hero+.section-header{
+ border-bottom:1px solid #655b45;
+}
+html[data-theme="woodcut"] .hero+.section-header::after{
+ content:"❦";
+ color:#4b4436;
+ font-size:20px;
+ align-self:center;
+}
+html[data-theme="woodcut"] .mode-grid{
+ gap:18px;
+}
+html[data-theme="woodcut"] .mode-card,
+html[data-theme="woodcut"] .mode-card:nth-child(2){
+ border:1px solid #4d463a;
+ border-top:3px double #353127;
+ padding:25px 24px 19px;
+ background:#f6f1e7;
+ min-height:208px;
+}
+html[data-theme="woodcut"] .mode-card:nth-child(2){
+ background:#ebe3d3;
+}
+html[data-theme="woodcut"] .mode-card::before{top:9px;left:24px;color:#6b604c}
+html[data-theme="woodcut"] .mode-card h2{font-size:clamp(23px,2.5vw,29px);margin:10px 0 7px;font-weight:800}
+html[data-theme="woodcut"] .mode-card p{min-height:48px;padding-right:78px;max-width:100%}
+html[data-theme="woodcut"] .mode-card .mode-art,
+html[data-theme="woodcut"] .mode-b .mode-art {
+ background:transparent;
+ border:0;
+ opacity:.98;
+ width:73px;
+ height:83px;
+ top:24px;
+ right:22px;
+}
+html[data-theme="woodcut"] .mode-card .mode-art .mode-glyph{visibility:hidden}
+html[data-theme="woodcut"] .mode-card.mode-a .mode-art {
+ background:transparent url('/assets/woodcut/engraved_back.webp') center/cover no-repeat;
+ width:49px;height:76px;
+ outline:1px solid #332d24;
+ outline-offset:2px;
+ transform:rotate(-7deg);
+ top:28px;right:29px;
+}
+html[data-theme="woodcut"] .mode-card.mode-b .mode-art{
+ background:url('/assets/woodcut/ui-seal.png') center/contain no-repeat;
+ transform:none;
+}
+html[data-theme="woodcut"] .mode-card .mode-link,
+html[data-theme="woodcut"] .mode-b .mode-link{
+ background:transparent;
+ color:#241f18;
+ border:0;
+ border-top:1px solid #71644f;
+ padding:10px 0 3px;
+ font-size:14px;
+ font-weight:700;
+ min-height:32px;
+ line-height:1.5;
+}
+html[data-theme="woodcut"] .mode-card:hover,
+html[data-theme="woodcut"] .mode-card:nth-child(2):hover{
+ border-color:#211c16;
+ background:#e8ddc9;
+}
+html[data-theme="woodcut"] .panel{
+ border:1px solid #554c3a;
+ background:#faf6eb;
+}
+html[data-theme="woodcut"] .panel .section-header{
+ border-bottom:1px solid #6d614b;
+}
+html[data-theme="woodcut"] .deck-stage{
+ border:1px solid #685b46;
+}
+html[data-theme="woodcut"] .card-fan{
+ border:3px double #4b4234;
+ background:#e2d7c0;
+}
+html[data-theme="woodcut"] .tarot-card{
+ border:1px solid #b09a77;
+}
+html[data-theme="woodcut"] .result-card,
+html[data-theme="woodcut"] .card-reading{
+ background:#f9f4e9;
+ border:1px solid #b0a28b;
+}
+html[data-theme="woodcut"] .result-panel .card-reading{
+ display:grid;
+ grid-template-columns:minmax(90px,138px) minmax(0,1fr);
+ gap:7px 18px;
+}
+html[data-theme="woodcut"] .result-panel .card-reading .tarot-card{
+ float:none;grid-column:1;grid-row:span 3;
+ width:100%;margin:0;aspect-ratio:160/260;
+}
+html[data-theme="woodcut"] .result-panel .card-reading .reading-segments,
+html[data-theme="woodcut"] .result-panel .card-reading h3,
+html[data-theme="woodcut"] .result-panel .card-reading .eyebrow,
+html[data-theme="woodcut"] .result-panel .card-reading p{grid-column:2;min-width:0;}
+html[data-theme="woodcut"] .catalog-banner{
+ padding:20px;
+ margin:20px 0;
+ border-top:3px double #5b5140;
+ border-bottom:1px solid #9e8e72;
+ background:#efe7d6;
+ display:grid;grid-template-columns:1fr minmax(145px,220px);
+ align-items:center;gap:19px;
+}
+html[data-theme="woodcut"] .catalog-banner h2{margin:3px 0 10px}
+html[data-theme="woodcut"] .catalog-banner p{margin:0;color:#5c5445}
+html[data-theme="woodcut"] .catalog-banner-side{display:grid;justify-items:start;gap:10px}
+html[data-theme="woodcut"] .catalog-progress progress{appearance:none;height:5px;width:100%;border:0;display:block;margin:7px 0 0}
+html[data-theme="woodcut"] progress::-webkit-progress-bar{background:#d6cbb4}
+html[data-theme="woodcut"] progress::-webkit-progress-value{background:#42392c}
+html[data-theme="woodcut"] .catalog-header{display:grid;grid-template-columns:1fr minmax(145px,220px);gap:20px;align-items:center;border-bottom:1px solid #6d614b;margin-bottom:18px}
+html[data-theme="woodcut"] .catalog-explainer{padding:11px 14px;border-left:3px double #60543d;background:#f2ebdb;color:#655a48;font-size:13px}
+html[data-theme="woodcut"] .catalog-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:18px 0}
+html[data-theme="woodcut"] .catalog-tabs button{
+ background:#f6f1e5;border:1px solid #93866e;color:#3e372a;
+ display:grid;padding:10px;gap:4px;text-align:left;
+}
+html[data-theme="woodcut"] .catalog-tabs button[aria-pressed="true"]{background:#dfd2b8;color:#211b13;box-shadow:none;}
+html[data-theme="woodcut"] .catalog-tabs button strong{font-family:var(--serif);font-size:16px}
+html[data-theme="woodcut"] .catalog-tabs button small{font-size:12px}
+html[data-theme="woodcut"] .catalog-section-title{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid #6d614b;margin-bottom:17px;}
+html[data-theme="woodcut"] .catalog-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:17px}
+html[data-theme="woodcut"] .catalog-card{min-width:0;padding:8px;border-bottom:1px solid #a5977d;background:transparent}
+html[data-theme="woodcut"] .catalog-card-top{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#625943;font-size:11px;margin-bottom:8px}
+html[data-theme="woodcut"] .catalog-card .catalog-art{margin:0;width:100%;height:auto;max-width:none;aspect-ratio:160/260;border:0}
+html[data-theme="woodcut"] .catalog-card h3{font-size:17px;margin:9px 0 3px;letter-spacing:.025em}
+html[data-theme="woodcut"] .catalog-card p{font-size:11px;color:#746954;line-height:1.5}
+html[data-theme="woodcut"] .catalog-card details{font-size:11px;padding:8px;border-color:#a99b7f;overflow-wrap:anywhere}
+html[data-theme="woodcut"] .catalog-card details summary{font-size:12px}
+@media(max-width:720px){
+ html[data-theme="woodcut"] .hero{
+   grid-template-columns:1fr;
+   padding:17px;
+   gap:9px;
+ }
+ html[data-theme="woodcut"] .hero-copy{grid-row:1;grid-column:1;padding:3px 2px 0}
+ html[data-theme="woodcut"] .hero-copy::before{font-size:9px;padding-bottom:7px;margin-bottom:11px}
+ html[data-theme="woodcut"] .hero-copy h1{font-size:clamp(27px,7vw,39px);line-height:1.28;}
+ html[data-theme="woodcut"] .hero-copy p{font-size:13px;line-height:1.67}
+ html[data-theme="woodcut"] .hero-art{grid-row:2;grid-column:1;width:100%;max-width:none;margin:0}
+ html[data-theme="woodcut"] .mode-grid{gap:10px;}
+ html[data-theme="woodcut"] .mode-card,
+ html[data-theme="woodcut"] .mode-card:nth-child(2){
+   min-height:180px;padding:15px 17px 12px;
+ }
+ html[data-theme="woodcut"] .mode-card h2{font-size:24px;}
+ html[data-theme="woodcut"] .mode-card::before{left:17px;top:6px}
+ html[data-theme="woodcut"] .mode-card p{min-height:40px;padding-right:58px;font-size:13px}
+ html[data-theme="woodcut"] .mode-card.mode-a .mode-art{width:40px;height:62px;top:21px;right:24px}
+ html[data-theme="woodcut"] .mode-card.mode-b .mode-art{width:54px;height:61px;top:19px;right:16px}
+ html[data-theme="woodcut"] .mode-card .mode-link{margin-top:10px}
+ html[data-theme="woodcut"] .result-panel .card-reading{
+ grid-template-columns:minmax(80px,98px) minmax(0,1fr);
+ gap:6px 12px;padding:13px;
+ }
+ html[data-theme="woodcut"] .catalog-banner{grid-template-columns:1fr;gap:12px;padding:16px}
+ html[data-theme="woodcut"] .catalog-header{grid-template-columns:1fr;gap:9px}
+ html[data-theme="woodcut"] .catalog-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+ html[data-theme="woodcut"] .catalog-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+}
+/* Prevent awkward desktop orphaning of “么？” on the hero title. */
+@media(min-width:721px){
+ html[data-theme="woodcut"] .hero-copy h1{font-size:clamp(31px,3.65vw,48px);letter-spacing:.025em}
+}

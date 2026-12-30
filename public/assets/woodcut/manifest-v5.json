@@ -1,0 +1,398 @@
+{
+  "method": "built-in imagegen; five generated 3x3 sheets",
+  "new_face_assets": 39,
+  "total_face_assets": 78,
+  "scene_counts": "Not reliable; SVG legend is authoritative",
+  "assets": [
+    {
+      "card_id": "WANDS_ACE",
+      "asset": "wands_ace.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 1,
+      "sha256": "d07a85027de0a568596b730532cab02f96edba83f265a3e0a76ba22f187b30f0",
+      "reference": "base_frame.png",
+      "count_legend": 1,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_02",
+      "asset": "wands_02.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 2,
+      "sha256": "3692454337d2a04f79fc5a81277af0aa226d73aa584fe6a93a4ba7ba236f7afd",
+      "reference": "base_frame.png",
+      "count_legend": 2,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_03",
+      "asset": "wands_03.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 3,
+      "sha256": "7d915ef8f72ecd3ed5934f136e2b0dad9593182cbe6e783766647f6ebb9fc858",
+      "reference": "base_frame.png",
+      "count_legend": 3,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_04",
+      "asset": "wands_04.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 4,
+      "sha256": "500f092f5987ab5809370a1e53933f7ceaaf2f1b3ec4dbd275b73ebef12bdd6d",
+      "reference": "base_frame.png",
+      "count_legend": 4,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_05",
+      "asset": "wands_05.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 5,
+      "sha256": "55c5d184ee9a6cbe67732e601dbe487d54bd6b1e3d57a1b457a13303f280bfff",
+      "reference": "base_frame.png",
+      "count_legend": 5,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_06",
+      "asset": "wands_06.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 6,
+      "sha256": "8343a5cb537a987e609e4a9da52a5acb586bbe3f88d0efcfd807a4ce359b625b",
+      "reference": "base_frame.png",
+      "count_legend": 6,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_07",
+      "asset": "wands_07.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 7,
+      "sha256": "c2bd76ec4d2ff57f2fe12f857e3a10c961e7f82332aae2c5a2b9f911f248f01c",
+      "reference": "base_frame.png",
+      "count_legend": 7,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_08",
+      "asset": "wands_08.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 8,
+      "sha256": "bb56259dd38352007f0ed7b29693035b333ac655fe007588042516cd84599370",
+      "reference": "base_frame.png",
+      "count_legend": 8,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_09",
+      "asset": "wands_09.jpg",
+      "source_sheet": "exec-8fa511b1-6158-4408-a672-c9faa59d72e9.png",
+      "cell_row_major": 9,
+      "sha256": "38ff0e85d4f554ca1cafabd205b8fe23a8452c84bad8c5576ac81b66b2fe652a",
+      "reference": "base_frame.png",
+      "count_legend": 9,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "WANDS_10",
+      "asset": "wands_10.jpg",
+      "source_sheet": "exec-5653ad0d-52af-4013-980c-6305881f22f1.png",
+      "cell_row_major": 1,
+      "sha256": "e55c5c83499bb4c3ad3e4d5b6ab86a5d0752fe1963c7cb51e6e1239d5f29c97a",
+      "reference": "base_frame.png",
+      "count_legend": 10,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_02",
+      "asset": "cups_02.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 1,
+      "sha256": "278808f3cf50d718b23a9ce80244a3296b637f426710e23bfc1bdfeb71da0f19",
+      "reference": "base_frame.png",
+      "count_legend": 2,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_03",
+      "asset": "cups_03.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 2,
+      "sha256": "a459c4b70962d0fe376666d993a7562d26d0044a0ca7ead01f8578350ef99b87",
+      "reference": "base_frame.png",
+      "count_legend": 3,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_04",
+      "asset": "cups_04.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 3,
+      "sha256": "1333091c5578bbba40e1449ad6cc7e616f3cdbcff7fd04847a61f3fed5b1470b",
+      "reference": "base_frame.png",
+      "count_legend": 4,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_05",
+      "asset": "cups_05.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 4,
+      "sha256": "10120b33be9ff4a7644bb2c45f6fcb234cbcc88e1fb989ee82570286e55b7d07",
+      "reference": "base_frame.png",
+      "count_legend": 5,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_06",
+      "asset": "cups_06.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 5,
+      "sha256": "1d58d5d36c93cec338e5d83c0ffdda499bbad9c027fe3fd314d88c4f3918d754",
+      "reference": "base_frame.png",
+      "count_legend": 6,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_07",
+      "asset": "cups_07.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 6,
+      "sha256": "c84918aa8247d70d7912077566292dd61e3b4d307cf6f0c32a8ab9df46e180d7",
+      "reference": "base_frame.png",
+      "count_legend": 7,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_08",
+      "asset": "cups_08.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 7,
+      "sha256": "e3178a473e38c3d5ab157a42604109977d0a50be76fa47191a9d54b36c4f7a25",
+      "reference": "base_frame.png",
+      "count_legend": 8,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_09",
+      "asset": "cups_09.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 8,
+      "sha256": "c801bf586fda3d43593c0fcee9d76cafa79ad87edeaf6d6da556c6254930a21e",
+      "reference": "base_frame.png",
+      "count_legend": 9,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "CUPS_10",
+      "asset": "cups_10.jpg",
+      "source_sheet": "exec-31284d57-f6c5-4f48-be50-25c2078b9a07.png",
+      "cell_row_major": 9,
+      "sha256": "473fba8cb3bb5b087d369268fdabdacc64cc9cad505726277713d0bd2a954836",
+      "reference": "base_frame.png",
+      "count_legend": 10,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_ACE",
+      "asset": "swords_ace.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 1,
+      "sha256": "7bc5e5b14c4ac6006f98b8b7163f13482a27b3be83b92f04e1b3803d270586a2",
+      "reference": "base_frame.png",
+      "count_legend": 1,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_02",
+      "asset": "swords_02.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 2,
+      "sha256": "61e6b36674273ac122205aecca105f02970903c86ecc6d3a8a83c5ca53a4e205",
+      "reference": "base_frame.png",
+      "count_legend": 2,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_03",
+      "asset": "swords_03.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 3,
+      "sha256": "8bca7b4bc5bfe6d8c3d39e1675a75756293210f7c8ce9f6aaea53cdd7c2aecd5",
+      "reference": "base_frame.png",
+      "count_legend": 3,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_04",
+      "asset": "swords_04.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 4,
+      "sha256": "6e87c6c674d22ce2989e2f6ffa771abba05c73f4443e6533c875c639ebfab8db",
+      "reference": "base_frame.png",
+      "count_legend": 4,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_05",
+      "asset": "swords_05.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 5,
+      "sha256": "afa451fa918774396629e786571c5f00f81b7b4003516e658724ae052d3ca809",
+      "reference": "base_frame.png",
+      "count_legend": 5,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_06",
+      "asset": "swords_06.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 6,
+      "sha256": "80a5d03664758911560977061aa6f4dd49a352da6a84743a3f16be02093a30ae",
+      "reference": "base_frame.png",
+      "count_legend": 6,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_07",
+      "asset": "swords_07.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 7,
+      "sha256": "703e4711e47f8110cf93d0ab5d55689679de8630497eb3c68c6bd199bd56719c",
+      "reference": "base_frame.png",
+      "count_legend": 7,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_08",
+      "asset": "swords_08.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 8,
+      "sha256": "1fdb10eedfdcfba75b334cfcfe27d6e54b6af029d6b6ba1b056d3420f5c80c5c",
+      "reference": "base_frame.png",
+      "count_legend": 8,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_09",
+      "asset": "swords_09.jpg",
+      "source_sheet": "exec-c0e63fc4-8d92-42c7-9c9c-9fd396bff785.png",
+      "cell_row_major": 9,
+      "sha256": "af3be1151d4103df33446042336dc6dae5bdbbd650693cc81c782417b9c0f056",
+      "reference": "base_frame.png",
+      "count_legend": 9,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "SWORDS_10",
+      "asset": "swords_10.jpg",
+      "source_sheet": "exec-5653ad0d-52af-4013-980c-6305881f22f1.png",
+      "cell_row_major": 2,
+      "sha256": "6c522a0b3da21f6d4571b81df016fb47ba0f96018cf43ea7d927fb573e30e19f",
+      "reference": "base_frame.png",
+      "count_legend": 10,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_ACE",
+      "asset": "pentacles_ace.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 1,
+      "sha256": "69f1d456cf4f80ca5d52e550d2c47833e8f44f4f8ca9436eff498476e30c9cd4",
+      "reference": "base_frame.png",
+      "count_legend": 1,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_02",
+      "asset": "pentacles_02.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 2,
+      "sha256": "f13077325d9588203ac10c2c5e9a28c74e28a279e087844954b732632224e8f5",
+      "reference": "base_frame.png",
+      "count_legend": 2,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_03",
+      "asset": "pentacles_03.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 3,
+      "sha256": "52b2c6e4726b3cd519544fb39f9a50eb11d9a8a750d89947e4b16481ad6e6932",
+      "reference": "base_frame.png",
+      "count_legend": 3,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_04",
+      "asset": "pentacles_04.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 4,
+      "sha256": "7b88e74cb154c922e6e653ce9522a50a7ef11ee935e014669e95528d95f69995",
+      "reference": "base_frame.png",
+      "count_legend": 4,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_05",
+      "asset": "pentacles_05.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 5,
+      "sha256": "4786aa7f06170bfed1c55681de603d4f6dde0e13bdafbff98dd084e3868bb65a",
+      "reference": "base_frame.png",
+      "count_legend": 5,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_06",
+      "asset": "pentacles_06.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 6,
+      "sha256": "7edc13e941e78ba4061b497dcdbfcf21760d1fb264c8119aa14f8f3ccf1773f9",
+      "reference": "base_frame.png",
+      "count_legend": 6,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_07",
+      "asset": "pentacles_07.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 7,
+      "sha256": "be612226006a430bf4e9e375dc9abad6adb7b79c75681d982b600ec2bbd0ce9e",
+      "reference": "base_frame.png",
+      "count_legend": 7,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_08",
+      "asset": "pentacles_08.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 8,
+      "sha256": "8042ec2d21103ba583f5a4ad7b37fe28c6ea500be0d87156778d83539e73ad36",
+      "reference": "base_frame.png",
+      "count_legend": 8,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_09",
+      "asset": "pentacles_09.jpg",
+      "source_sheet": "exec-0f4693f4-0b0c-4ce8-9af7-05ec356c317c.png",
+      "cell_row_major": 9,
+      "sha256": "a522434f8ca8aca59bec6494078d79ee66ba5255eed1cb4dede03d5913b039ce",
+      "reference": "base_frame.png",
+      "count_legend": 9,
+      "scene_count_verified": false
+    },
+    {
+      "card_id": "PENTACLES_10",
+      "asset": "pentacles_10.jpg",
+      "source_sheet": "exec-5653ad0d-52af-4013-980c-6305881f22f1.png",
+      "cell_row_major": 3,
+      "sha256": "9d7daa9c32ea500d3d20bcc66812c78a30c32df9e01239f63498c0b4533a28c0",
+      "reference": "base_frame.png",
+      "count_legend": 10,
+      "scene_count_verified": false
+    }
+  ]
+}

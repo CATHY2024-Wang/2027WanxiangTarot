@@ -1,0 +1,430 @@
+[
+  {
+    "asset": "/assets/mucha/major-17.webp",
+    "source": "01-major-star-lovers-hermit.png",
+    "crop": [
+      0,
+      0,
+      512,
+      1024
+    ],
+    "width": 512,
+    "height": 1024,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-06.webp",
+    "source": "01-major-star-lovers-hermit.png",
+    "crop": [
+      512,
+      0,
+      1024,
+      1024
+    ],
+    "width": 512,
+    "height": 1024,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-09.webp",
+    "source": "01-major-star-lovers-hermit.png",
+    "crop": [
+      1024,
+      0,
+      1536,
+      1024
+    ],
+    "width": 512,
+    "height": 1024,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-02.webp",
+    "source": "03-major-priestess-empress-magician.png",
+    "crop": [
+      0,
+      0,
+      512,
+      1024
+    ],
+    "width": 512,
+    "height": 1024,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-03.webp",
+    "source": "03-major-priestess-empress-magician.png",
+    "crop": [
+      512,
+      0,
+      1024,
+      1024
+    ],
+    "width": 512,
+    "height": 1024,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-01.webp",
+    "source": "03-major-priestess-empress-magician.png",
+    "crop": [
+      1024,
+      0,
+      1536,
+      1024
+    ],
+    "width": 512,
+    "height": 1024,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-00.webp",
+    "source": "04-major-six-1.png",
+    "crop": [
+      0,
+      0,
+      341,
+      768
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-04.webp",
+    "source": "04-major-six-1.png",
+    "crop": [
+      341,
+      0,
+      683,
+      768
+    ],
+    "width": 342,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-05.webp",
+    "source": "04-major-six-1.png",
+    "crop": [
+      683,
+      0,
+      1024,
+      768
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-07.webp",
+    "source": "04-major-six-1.png",
+    "crop": [
+      0,
+      768,
+      341,
+      1536
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-08.webp",
+    "source": "04-major-six-1.png",
+    "crop": [
+      341,
+      768,
+      683,
+      1536
+    ],
+    "width": 342,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-10.webp",
+    "source": "04-major-six-1.png",
+    "crop": [
+      683,
+      768,
+      1024,
+      1536
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-11.webp",
+    "source": "05-major-six-2.png",
+    "crop": [
+      0,
+      0,
+      341,
+      768
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-12.webp",
+    "source": "05-major-six-2.png",
+    "crop": [
+      341,
+      0,
+      683,
+      768
+    ],
+    "width": 342,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-13.webp",
+    "source": "05-major-six-2.png",
+    "crop": [
+      683,
+      0,
+      1024,
+      768
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-14.webp",
+    "source": "05-major-six-2.png",
+    "crop": [
+      0,
+      768,
+      341,
+      1536
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-15.webp",
+    "source": "05-major-six-2.png",
+    "crop": [
+      341,
+      768,
+      683,
+      1536
+    ],
+    "width": 342,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-16.webp",
+    "source": "05-major-six-2.png",
+    "crop": [
+      683,
+      768,
+      1024,
+      1536
+    ],
+    "width": 341,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-18.webp",
+    "source": "06-major-four.png",
+    "crop": [
+      0,
+      0,
+      512,
+      768
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-19.webp",
+    "source": "06-major-four.png",
+    "crop": [
+      512,
+      0,
+      1024,
+      768
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-20.webp",
+    "source": "06-major-four.png",
+    "crop": [
+      0,
+      768,
+      512,
+      1536
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/major-21.webp",
+    "source": "06-major-four.png",
+    "crop": [
+      512,
+      768,
+      1024,
+      1536
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/court-11.webp",
+    "source": "07-court.png",
+    "crop": [
+      0,
+      0,
+      512,
+      768
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/court-12.webp",
+    "source": "07-court.png",
+    "crop": [
+      512,
+      0,
+      1024,
+      768
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/court-13.webp",
+    "source": "07-court.png",
+    "crop": [
+      0,
+      768,
+      512,
+      1536
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/court-14.webp",
+    "source": "07-court.png",
+    "crop": [
+      512,
+      768,
+      1024,
+      1536
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/pip-wands.webp",
+    "source": "08-pip-backgrounds.png",
+    "crop": [
+      0,
+      0,
+      512,
+      768
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/pip-cups.webp",
+    "source": "08-pip-backgrounds.png",
+    "crop": [
+      512,
+      0,
+      1024,
+      768
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/pip-swords.webp",
+    "source": "08-pip-backgrounds.png",
+    "crop": [
+      0,
+      768,
+      512,
+      1536
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/pip-pentacles.webp",
+    "source": "08-pip-backgrounds.png",
+    "crop": [
+      512,
+      768,
+      1024,
+      1536
+    ],
+    "width": 512,
+    "height": 768,
+    "generation": "pre-frame",
+    "visual_verified": true
+  },
+  {
+    "asset": "/assets/mucha/hero.webp",
+    "source": "02-hero.png",
+    "width": 1536,
+    "height": 1024,
+    "generation": "pre-frame",
+    "visual_verified": true
+  }
+]

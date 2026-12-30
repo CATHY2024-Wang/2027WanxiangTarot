@@ -24,7 +24,7 @@ export function recommendSpread(topic,mode='A') {
 }
 function initialState() {
   return {stage:'home',mode:'A',sessionId:null,question:'',profile:null,topic:null,
-    spread:null,deckId:null,positions:[],selected:[],randomChosen:false,
+    spread:null,deckId:null,positions:[],selected:[],randomChosen:false,cutOffset:0,
     reversed:true,drawId:null,cards:[],revealed:0,reading:null,dialog:[],busy:false,error:'',
     needsClarification:false,clarificationCount:0,originalQuestion:'',confirmPending:false,relevanceRating:null,blocked:false};
 }
@@ -58,7 +58,7 @@ export class Flow {
   // Strictly allowlisted anonymous local events. Do not include sessionId, questions,
   // birth data, card identities, timestamps, or arbitrary payloads.
   _event(name,details={}) {
-    const allowed=['entry_started','profile_chosen','intent_submitted','clarification_requested','clarification_answered','intent_confirmed','deck_ready','draw_confirmed','reading_completed','upgraded','followup_completed','operation_failed','session_cleared','relevance_rated','intent_blocked'];
+    const allowed=['entry_started','profile_chosen','intent_submitted','clarification_requested','clarification_answered','intent_confirmed','deck_ready','draw_confirmed','reading_completed','upgraded','followup_completed','operation_failed','session_cleared','relevance_rated','intent_blocked','deck_cut'];
     if(!allowed.includes(name))return;
     const topicMap={relationship:'relationship',love:'relationship',romance:'relationship',future:'future',time:'future',choice:'choice',self:'self',growth:'self',career:'career',other:'other'};
     const event={name,mode:this.state.mode==='B'?'B':'A',elapsedMs:Math.round(Math.max(0,Date.now()-this.startedAt)/1000)*1000};
@@ -152,10 +152,19 @@ export class Flow {
     return this._run(async()=>{
       const data=await this.api('shuffle',{sessionId:this.state.sessionId,spreadId:selectedSpread.id,reversed:!!reversed});
       this._assert(data.deckId&&Array.isArray(data.positions)&&data.positions.length===78,'洗牌失败，请重试。');
-      this._update({deckId:data.deckId,positions:data.positions,selected:[],randomChosen:false,reversed:!!reversed,
+      this._update({deckId:data.deckId,positions:data.positions,selected:[],randomChosen:false,cutOffset:0,reversed:!!reversed,
         spread:{...selectedSpread,slots:data.slots||selectedSpread.slots},stage:'selecting'});this._event('deck_ready');
       return data;
     });
+  }
+  cut(offset){
+    this._assert(this.state.deckId&&this.state.positions.length===78&&!this.state.drawId&&!this.state.confirmPending,'只有确认前的牌叠可以切开。');
+    this._assert(!this.state.busy&&!this.state.randomChosen&&!this.state.selected.length,'请先放回所有已选的牌，再切牌。');
+    this._assert(Number.isInteger(offset)&&offset>0&&offset<78,'请选择牌叠内部的位置。');
+    const p=this.state.positions;
+    this._update({positions:[...p.slice(offset),...p.slice(0,offset)],cutOffset:(this.state.cutOffset+offset)%p.length,error:''});
+    this._event('deck_cut');
+    return this.state.positions;
   }
   toggle(index){
     this._assert(this.state.deckId&&!this.state.drawId&&!this.state.confirmPending,'目前不能选择牌卡。');

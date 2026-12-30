@@ -1,0 +1,109 @@
+{
+  "generated_base": {
+    "asset": "/assets/mucha/base_frame.png",
+    "source": "exec-a5671b58-d8d1-4667-aec4-b23641dec370.png",
+    "size": [
+      1024,
+      1536
+    ]
+  },
+  "generated_referenced": [
+    {
+      "asset": "/assets/mucha/back-texture.webp",
+      "source": "exec-f631c279-48ac-4066-8f78-c8da4b58f942.png",
+      "reference": "base_frame.png",
+      "production": "top-half mirrored 180 degrees; pixel-exact rotation verified",
+      "size": [
+        1024,
+        1536
+      ],
+      "visual_verified": true
+    },
+    {
+      "asset": "/assets/mucha/ui-moon.png",
+      "source": "exec-5f41be32-7f85-4b82-8890-680b0bcb7f44.png",
+      "reference": "base_frame.png",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 45679,
+      "visual_verified": true
+    },
+    {
+      "asset": "/assets/mucha/ui-sun.png",
+      "source": "exec-5f41be32-7f85-4b82-8890-680b0bcb7f44.png",
+      "reference": "base_frame.png",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 46130,
+      "visual_verified": true
+    },
+    {
+      "asset": "/assets/mucha/seal-wands.png",
+      "source": "exec-1c083972-f64d-4c9e-8468-a1823cd7cb80.png",
+      "reference": "base_frame.png",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 45770,
+      "visual_verified": true
+    },
+    {
+      "asset": "/assets/mucha/seal-cups.png",
+      "source": "exec-1c083972-f64d-4c9e-8468-a1823cd7cb80.png",
+      "reference": "base_frame.png",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 45791,
+      "visual_verified": true
+    },
+    {
+      "asset": "/assets/mucha/seal-swords.png",
+      "source": "exec-1c083972-f64d-4c9e-8468-a1823cd7cb80.png",
+      "reference": "base_frame.png",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 45798,
+      "visual_verified": true
+    },
+    {
+      "asset": "/assets/mucha/seal-pentacles.png",
+      "source": "exec-1c083972-f64d-4c9e-8468-a1823cd7cb80.png",
+      "reference": "base_frame.png",
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "transparent_pixels": 45669,
+      "visual_verified": true
+    }
+  ],
+  "derived": [
+    {
+      "asset": "/assets/mucha/frame-overlay.webp",
+      "source": "base_frame.png",
+      "alpha": "manual path aperture, 0/255"
+    },
+    {
+      "asset": "/assets/mucha/ui-seal.png",
+      "source": "ui-sun.png",
+      "alias": true
+    }
+  ],
+  "coverage": {
+    "major_independent_illustrations": 22,
+    "court_base_illustrations": 4,
+    "court_rendered_variants": 16,
+    "pip_backgrounds": 4,
+    "pip_rendered_variants": 40,
+    "hero": 1
+  }
+}

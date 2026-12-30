@@ -104,3 +104,23 @@ test('blocked intent never enables a card draw',async()=>{
   assert.equal(flow.state.blocked,false);
   assert.equal(flow.state.stage,'spread');
 });
+
+test('cut rotates actual opaque positions, does not re-shuffle or change locked draw',async()=>{
+  const {flow,confirmPayloads}=setup();
+  await flow.start('A');
+  await flow.intent('关系怎么考虑');
+  await flow.shuffle();
+  const p=flow.cut(39);
+  assert.deepEqual(p,[...Array.from({length:39},(_,i)=>i+39),...Array.from({length:39},(_,i)=>i)]);
+  assert.equal(new Set(p).size,78);
+  assert.equal(flow.state.deckId,'D');
+  assert.equal(flow.state.cutOffset,39);
+  p.slice(0,3).forEach(i=>flow.toggle(i));
+  assert.throws(()=>flow.cut(2),/放回/);
+  await assert.rejects(flow.confirm());
+  assert.throws(()=>flow.cut(2));
+  await flow.confirm();
+  assert.deepEqual(confirmPayloads[0].positions,[39,40,41]);
+  assert.deepEqual(confirmPayloads[1],confirmPayloads[0]);
+  assert.throws(()=>flow.cut(2));
+});

@@ -159,8 +159,11 @@ async function staticFile(req,res,url){
  if(!['GET','HEAD'].includes(req.method))throw err(405,'不支持的请求方法。');
  let decoded;try{decoded=decodeURIComponent(url.pathname);}catch{throw err(400,'无效路径。');}
  const page=decoded==='/'?'/index.html':(decoded==='/studio'||decoded==='/studio/')?'/studio/index.html':decoded;
- const file=path.resolve(root,'.'+page);
- if(!file.startsWith(root+path.sep))throw err(404,'页面不存在。');
+ const exposedSource=/^\/src\/(?:styles\/(?:themes\/(?:stardew|mucha|woodcut|riso|animation)\.css|ritual\.css)|components\/CardBacks\/(?:stardew|mucha|woodcut|riso|animation)\.js)$/.test(page);
+ if(page.startsWith('/src/')&&!exposedSource)throw err(404,'页面不存在。');
+ const allowedRoot=exposedSource?path.dirname(root):root;
+ const file=path.resolve(allowedRoot,'.'+page);
+ if(!file.startsWith(allowedRoot+path.sep))throw err(404,'页面不存在。');
  const ext=path.extname(file);
  if(!Object.hasOwn(mime,ext))throw err(404,'页面不存在。');
  let buf;try{buf=await readFile(file);}catch{throw err(404,'页面不存在。');}

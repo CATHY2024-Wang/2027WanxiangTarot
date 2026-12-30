@@ -1,0 +1,920 @@
+/* Wanxiang / PRINT EDITION: scoped to the applied two-plate editorial theme. */
+html[data-theme='riso'] {
+  color-scheme: light;
+  --bg:#f5eddd;
+  --bg-deep:#ede3d1;
+  --surface:#faf4e8;
+  --surface-high:#e5e8f3;
+  --surface-soft:#f7eee1;
+  --line:#243fac55;
+  --line-gold:#243fac88;
+  --text:#233273;
+  --muted:#3f4d79;
+  --quiet:#57618a;
+  --gold:#243fac;
+  --gold-dark:#243fac;
+  --lavender:#c13341;
+  --sage:#243fac;
+  --r-paper:#f5eddd;
+  --r-white:#fcf8ee;
+  --r-ultra:#243fac;
+  --r-dark:#233273;
+  --r-red:#f45857;
+  --r-red-dark:#b82937;
+  --r-blue-screen:#dce1f0;
+  --paper:var(--r-paper);
+  --ink:var(--r-dark);
+  --accent:var(--r-ultra);
+  --paper-strong:var(--r-blue-screen);
+  --on-accent:var(--r-white);
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --radius:0;
+  --shadow:none;
+  --serif:"Noto Sans SC","Noto Sans CJK SC",Arial,sans-serif;
+  --sans:"Noto Sans SC","Noto Sans CJK SC",Arial,"PingFang SC","Microsoft Yahei",sans-serif;
+  --max-width:1080px;
+  background:var(--r-paper);
+}
+html[data-theme='riso'] body {
+  background:var(--r-paper);
+  color:var(--r-dark);
+  font-family:var(--sans);
+  font-size:15px;
+  font-feature-settings:"tnum" 1,"ss01" 1;
+  line-height:1.7;
+}
+html[data-theme='riso'] body::before {
+  opacity:.07;
+  background-image:radial-gradient(var(--r-ultra) .35px,transparent .5px);
+  background-size:5px 5px;
+  z-index:0;
+}
+html[data-theme='riso'] #app {isolation:isolate;position:relative}
+html[data-theme='riso'] ::selection {color:var(--r-dark);background:#f8a8a0}
+html[data-theme='riso'] h1,html[data-theme='riso'] h2,html[data-theme='riso'] h3 {
+  font-family:var(--sans);
+  font-weight:800;
+  letter-spacing:-.045em;
+  line-height:1.27;
+}
+html[data-theme='riso'] h1 {font-size:clamp(32px,5.5vw,65px)}
+html[data-theme='riso'] h2 {font-size:clamp(21px,2.6vw,31px)}
+html[data-theme='riso'] h3 {font-size:clamp(17px,1.9vw,23px)}
+html[data-theme='riso'] p {font-weight:400}
+html[data-theme='riso'] a {color:var(--r-ultra);text-decoration:underline;text-underline-offset:4px}
+html[data-theme='riso'] :focus-visible {outline:3px solid var(--r-red-dark);outline-offset:3px}
+html[data-theme='riso'] .topbar {
+  background:var(--r-paper);
+  color:var(--r-dark);
+  border-bottom:3px solid var(--r-ultra);
+  backdrop-filter:none;
+  gap:20px;
+}
+html[data-theme='riso'] .topbar::after {
+  content:"";
+  position:absolute;
+  inset:auto 0 -5px;
+  border-bottom:1px solid var(--r-red);
+  pointer-events:none;
+}
+html[data-theme='riso'] .brand {
+  font-family:var(--sans);
+  font-weight:900;
+  letter-spacing:-.05em;
+  color:var(--r-dark);
+  font-size:24px;
+}
+html[data-theme='riso'] .brand small {font-size:10px;letter-spacing:.08em}
+html[data-theme='riso'] .brand-mark,html[data-theme='riso'] .brand-symbol{
+  color:var(--r-paper);
+  background:var(--r-ultra);
+  border:0;
+  border-radius:0;
+  box-shadow:none;
+  width:38px;height:38px;
+  font-size:27px;
+  line-height:1;
+}
+html[data-theme='riso'] .brand-accent {color:var(--r-red-dark)}
+html[data-theme='riso'] .nav button,html[data-theme='riso'] .nav a {
+  color:var(--r-dark);
+  background:transparent;
+  border:1px solid transparent;
+  box-shadow:none;
+  border-radius:0;
+}
+html[data-theme='riso'] .nav button:hover,html[data-theme='riso'] .nav a:hover {
+  color:var(--r-ultra);
+  background:var(--r-blue-screen);
+  border-color:var(--r-ultra);
+}
+html[data-theme='riso'] main {
+  padding-top:27px;
+  padding-bottom:55px;
+  position:relative;
+}
+html[data-theme='riso'] .hero {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(240px,.83fr);
+  align-items:center;
+  gap:24px;
+  padding:28px 0 36px;
+  border-bottom:2px solid var(--r-ultra);
+  isolation:auto;
+}
+html[data-theme='riso'] .hero-copy {
+  order:0;
+  max-width:100%;
+  z-index:auto;
+  border-left:8px solid var(--r-red);
+  padding:12px 0 18px 22px;
+  align-self:center;
+}
+html[data-theme='riso'] .hero-copy::before {
+  content:"万象塔罗 / 纸本索引 001—078";
+  display:block;
+  color:var(--r-ultra);
+  font:650 10px/1.4 var(--mono),var(--sans);
+  letter-spacing:.065em;
+  margin-bottom:20px;
+}
+html[data-theme='riso'] .hero-copy h1 {
+  color:var(--r-ultra);
+  line-height:1.13;
+  font-weight:900;
+  margin:0 0 18px;
+}
+html[data-theme='riso'] .hero-copy p {
+  color:var(--r-dark);
+  max-width:30rem;
+  line-height:1.9;
+  font-size:16px;
+}
+html[data-theme='riso'] .hero-art {
+  position:relative;
+  width:100%;
+  inset:auto;
+  transform:none;
+  opacity:1;
+  z-index:auto;
+  order:1;
+  padding:0;
+  border:1px solid var(--r-ultra);
+  background:var(--r-paper);
+}
+html[data-theme='riso'] .hero-art svg {width:100%;height:auto;display:block}
+html[data-theme='riso'] .hero+.section-header{
+  margin:24px 0 15px;
+  border-bottom:1px solid var(--r-ultra);
+  padding-bottom:8px;
+}
+html[data-theme='riso'] .hero+.section-header::after{
+  content:"01  /  02";
+  font:750 12px/1 var(--mono);
+  color:var(--r-red-dark);
+  letter-spacing:.12em;
+}
+html[data-theme='riso'] .section-header {border-bottom:1px solid var(--r-ultra);padding-bottom:10px}
+html[data-theme='riso'] .section-header h1,html[data-theme='riso'] .section-header h2 {color:var(--r-ultra)}
+html[data-theme='riso'] .mode-grid{
+  gap:0;
+  border:1px solid var(--r-ultra);
+  margin-bottom:22px;
+}
+html[data-theme='riso'] .mode-card,html[data-theme='riso'] .mode-card:nth-child(2){
+  display:block;
+  min-height:240px;
+  padding:22px 24px 16px;
+  border-radius:0;
+  border:0;
+  box-shadow:none;
+  background:var(--r-white);
+  color:var(--r-dark);
+}
+html[data-theme='riso'] .mode-card:first-child{
+  background:var(--r-ultra);
+  color:var(--r-white);
+}
+html[data-theme='riso'] .mode-card:first-child::after{
+  content:"01";
+  position:absolute;
+  bottom:auto;right:18px;top:11px;
+  color:var(--r-white);
+  opacity:.13;
+  border:0;box-shadow:none;
+  width:auto;height:auto;
+  font-size:88px;line-height:1;
+  font-weight:900;
+  font-family:var(--mono);
+  z-index:-1;
+}
+html[data-theme='riso'] .mode-card:nth-child(2)::after{
+  content:"02";
+  position:absolute;
+  bottom:auto;right:18px;top:11px;
+  color:var(--r-ultra);
+  opacity:.13;
+  border:0;box-shadow:none;
+  width:auto;height:auto;
+  font-size:88px;line-height:1;
+  font-weight:900;
+  font-family:var(--mono);
+  z-index:-1;
+}
+html[data-theme='riso'] .mode-card:first-child::before,html[data-theme='riso'] .mode-card:nth-child(2)::before{
+  display:block;
+  color:inherit;
+  opacity:1;
+  font:700 10px/1.4 var(--mono),var(--sans);
+  letter-spacing:.055em;
+  margin-bottom:8px;
+}
+html[data-theme='riso'] .mode-card:first-child::before{content:"01 / 一次抽牌"}
+html[data-theme='riso'] .mode-card:nth-child(2)::before{content:"02 / 个人咨询"}
+html[data-theme='riso'] .mode-card h2{
+  color:inherit;
+  font-size:clamp(24px,3vw,32px);
+  margin:12px 0 9px;
+  padding-right:70px;
+  font-weight:850;
+}
+html[data-theme='riso'] .mode-card p{
+  color:inherit;
+  padding-right:30px;
+  max-width:28rem;
+  font-size:14px;
+  line-height:1.75;
+  opacity:.94;
+  margin-bottom:15px;
+}
+html[data-theme='riso'] .mode-meta{
+  color:inherit;
+  font-size:12px;
+  opacity:1;
+}
+html[data-theme='riso'] .mode-card .mode-link{
+  color:inherit;
+  border-color:currentColor;
+  border-top:1px solid currentColor;
+  font-weight:700;
+  margin-top:15px;
+  padding-top:12px;
+}
+html[data-theme='riso'] .mode-art,html[data-theme='riso'] .mode-b .mode-art{
+  background:var(--r-paper);
+  border:1px solid var(--r-red);
+  border-radius:0;
+  transform:rotate(-6deg);
+  box-shadow:none;
+  color:var(--r-ultra);
+  width:51px;
+  height:51px;
+  top:26px;
+  right:25px;
+  opacity:1;
+}
+html[data-theme='riso'] .mode-b .mode-art{
+  background:var(--r-red);
+  border:1px solid var(--r-ultra);
+  transform:rotate(6deg);
+}
+html[data-theme='riso'] .mode-glyph,html[data-theme='riso'] .mode-b .mode-glyph{
+  color:var(--r-dark);
+  font-size:30px;
+  line-height:1;
+}
+html[data-theme='riso'] .mode-card:hover{filter:brightness(1.04);box-shadow:inset 0 0 0 3px var(--r-red)}
+html[data-theme='riso'] .view-content>.panel {
+  border:1px solid var(--r-ultra);
+  border-top:5px solid var(--r-ultra);
+  background:var(--r-white);
+  box-shadow:none;
+  max-width:820px;
+}
+html[data-theme='riso'] .panel,html[data-theme='riso'] .result-card,html[data-theme='riso'] .spread-card,html[data-theme='riso'] .card-reading,html[data-theme='riso'] .form-card {
+  background:var(--r-white);
+  color:var(--r-dark);
+  border:1px solid var(--r-ultra);
+  border-radius:0;
+  box-shadow:none;
+}
+html[data-theme='riso'] .panel>.section-header:first-child{
+  border-left:6px solid var(--r-red);
+  padding:8px 0 14px 13px;
+}
+html[data-theme='riso'] .panel .section-header h1{font-size:clamp(24px,3.7vw,39px);letter-spacing:-.04em}
+html[data-theme='riso'] .topic-grid{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0;
+  border:1px solid var(--r-ultra);
+}
+html[data-theme='riso'] .topic-card{
+  border:0;
+  border-right:1px solid var(--r-ultra);
+  border-bottom:1px solid var(--r-ultra);
+  border-radius:0;
+  box-shadow:none;
+  background:var(--r-paper);
+  color:var(--r-dark);
+  justify-content:flex-start;
+  padding:16px;
+}
+html[data-theme='riso'] .topic-card:nth-child(2n){border-right:0}
+html[data-theme='riso'] .topic-card:nth-last-child(-n+2){border-bottom:0}
+html[data-theme='riso'] .topic-card .topic-icon {
+  border:1px solid var(--r-ultra);
+  color:var(--r-ultra);
+  width:30px;height:30px;display:grid;place-items:center;
+  border-radius:0;font-size:20px;
+}
+html[data-theme='riso'] .topic-card:hover {background:var(--r-paper)}
+html[data-theme='riso'] .topic-card .chip {
+  background:var(--r-white);
+  border:1px solid var(--r-ultra);
+  color:var(--r-dark);
+  border-radius:0;
+  text-align:left;
+}
+html[data-theme='riso'] .topic-card .chip:hover,html[data-theme='riso'] .chip:hover {background:var(--r-blue-screen);border-color:var(--r-ultra)}
+html[data-theme='riso'] .chip,html[data-theme='riso'] .chips button{
+  border:1px solid var(--r-ultra);
+  border-radius:0;
+  background:var(--r-paper);
+  color:var(--r-dark);
+}
+html[data-theme='riso'] .btn,html[data-theme='riso'] button.primary,html[data-theme='riso'] button.secondary,html[data-theme='riso'] button.ghost{
+  border-radius:0;
+  box-shadow:none;
+  font-weight:750;
+  letter-spacing:.015em;
+  transition:background .12s,color .12s;
+}
+html[data-theme='riso'] .btn.primary,html[data-theme='riso'] button.primary{
+  background:var(--r-ultra);
+  color:var(--r-white);
+  border:1px solid var(--r-ultra);
+}
+html[data-theme='riso'] .btn.secondary,html[data-theme='riso'] button.secondary{
+  background:var(--r-red);
+  color:#192757;
+  border:1px solid var(--r-ultra);
+}
+html[data-theme='riso'] .btn.ghost,html[data-theme='riso'] button.ghost{
+  background:transparent;
+  color:var(--r-ultra);
+  border:1px solid var(--r-ultra);
+}
+html[data-theme='riso'] .btn:hover{filter:none;transform:none;text-decoration:underline;text-underline-offset:3px}
+html[data-theme='riso'] .nav .btn.ghost{border:0;border-bottom:1px solid var(--r-ultra)}
+html[data-theme='riso'] button:disabled{opacity:.45}
+html[data-theme='riso'] input,html[data-theme='riso'] textarea,html[data-theme='riso'] select{
+  color:var(--r-dark);
+  background:var(--r-paper);
+  border:1px solid var(--r-ultra);
+  border-radius:0;
+  min-height:47px;
+  box-shadow:none;
+  accent-color:var(--r-ultra);
+}
+html[data-theme='riso'] input::placeholder,html[data-theme='riso'] textarea::placeholder{color:#606a92}
+html[data-theme='riso'] input:focus,html[data-theme='riso'] select:focus,html[data-theme='riso'] textarea:focus{
+  border-color:var(--r-ultra);
+  box-shadow:none;
+  outline:2px solid var(--r-red-dark);
+  outline-offset:1px;
+}
+html[data-theme='riso'] input[type=checkbox],html[data-theme='riso'] input[type=radio]{width:auto;min-height:auto;accent-color:var(--r-ultra)}
+html[data-theme='riso'] label,html[data-theme='riso'] .field-label {font-weight:600;color:var(--r-dark)}
+html[data-theme='riso'] .composer {
+  background:var(--r-paper);
+  border:1px solid var(--r-ultra);
+  border-left:5px solid var(--r-ultra);
+  border-radius:0;
+  backdrop-filter:none;
+  box-shadow:none;
+}
+html[data-theme='riso'] .composer textarea,html[data-theme='riso'] .composer input{
+  background:var(--r-white);
+  border:1px solid var(--r-ultra);
+}
+html[data-theme='riso'] .message,html[data-theme='riso'] .message.assistant{
+  border:1px solid var(--r-ultra);
+  border-left:4px solid var(--r-ultra);
+  background:var(--r-paper);
+  color:var(--r-dark);
+  border-radius:0;
+  box-shadow:none;
+}
+html[data-theme='riso'] .message.user{
+  background:var(--r-ultra);
+  color:var(--r-white);
+  border:1px solid var(--r-ultra);
+  border-right:4px solid var(--r-red);
+  border-radius:0;
+}
+html[data-theme='riso'] .message.assistant::before{
+  content:"咨询师";
+  display:block;
+  color:var(--r-red-dark);
+  font-size:9px;
+  font-weight:800;
+  letter-spacing:.13em;
+  margin-bottom:5px;
+}
+html[data-theme='riso'] .message.user::before{
+  content:"我";
+  display:block;
+  color:var(--r-white);
+  opacity:1;
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:.13em;
+  margin-bottom:5px;
+}
+html[data-theme='riso'] .privacy-note,html[data-theme='riso'] .notice,html[data-theme='riso'] .status,html[data-theme='riso'] details {
+  background:var(--r-paper);
+  border:1px solid var(--r-ultra);
+  color:var(--r-dark);
+  border-radius:0;
+  box-shadow:none;
+}
+html[data-theme='riso'] .privacy-note{border-left:4px solid var(--r-red)}
+html[data-theme='riso'] details summary{color:var(--r-ultra);font-weight:700}
+html[data-theme='riso'] .status.error {
+  background:#fde2dd;
+  color:#7b1e27;
+  border-color:#b82937;
+}
+html[data-theme='riso'] .status.loading {
+  background:var(--r-blue-screen);
+  color:var(--r-dark);
+}
+html[data-theme='riso'] .spread-card {border-radius:0}
+html[data-theme='riso'] .spread-title {font-family:var(--sans);font-weight:800}
+html[data-theme='riso'] .spread-card:has(input:checked){
+  border:1px solid var(--r-ultra);
+  border-left:5px solid var(--r-red);
+  background:var(--r-blue-screen);
+  box-shadow:none;
+}
+html[data-theme='riso'] .spread-card:hover{
+  border-color:var(--r-ultra);
+  background:var(--r-blue-screen);
+}
+html[data-theme='riso'] .spread-slots>span {
+  background:var(--r-white);border:1px solid var(--r-ultra);color:var(--r-dark);border-radius:0;
+}
+html[data-theme='riso'] .spread-slots i{
+  color:var(--r-red-dark);
+  font-weight:800;
+}
+html[data-theme='riso'] .stepper{
+  margin:8px 0 24px;
+  gap:0;
+  border-bottom:1px solid var(--r-ultra);
+}
+html[data-theme='riso'] .stepper li{
+  flex-direction:row;
+  justify-content:center;
+  border-right:1px solid var(--r-ultra);
+  border-top:0;
+  border-bottom:0;
+  padding:7px 3px;
+  color:var(--r-dark);
+  font-size:12px;
+}
+html[data-theme='riso'] .stepper li:last-child{border-right:0}
+html[data-theme='riso'] .stepper li>span {
+  border-radius:0;
+  border:1px solid var(--r-ultra);
+  color:var(--r-ultra);
+  width:25px;height:25px;font-family:var(--mono);
+}
+html[data-theme='riso'] .stepper li.active{
+  background:var(--r-ultra);
+  color:var(--r-white);
+  font-weight:750;
+}
+html[data-theme='riso'] .stepper li.active>span{
+  border:1px solid var(--r-white);
+  background:var(--r-ultra);
+  color:var(--r-white);
+}
+html[data-theme='riso'] .stepper li.done>span {
+  background:var(--r-red);
+  color:var(--r-dark);
+  border:1px solid var(--r-ultra);
+}
+html[data-theme='riso'] .deck-stage {
+  background:var(--r-white);
+  border-color:var(--r-ultra);
+  border-radius:0;
+  box-shadow:none;
+}
+html[data-theme='riso'] .deck-stage::before {
+  content:"";
+  inset:6px;
+  border:1px solid var(--r-ultra);
+  border-radius:0;
+  background:transparent;
+  box-shadow:none;
+}
+html[data-theme='riso'] .card-fan {
+  background-color:var(--r-blue-screen);
+  background-image:radial-gradient(var(--r-ultra) .6px,transparent .85px);
+  background-size:7px 7px;
+  border-radius:0;
+  border-block:1px solid var(--r-ultra);
+  box-shadow:none;
+  scrollbar-color:var(--r-ultra) var(--r-paper);
+}
+html[data-theme='riso'] .tarot-card,html[data-theme='riso'] .tarot-face,html[data-theme='riso'] .tarot-back {
+  border-radius:0;
+  border:1px solid var(--r-ultra);
+  background:var(--r-paper);
+  box-shadow:none;
+}
+html[data-theme='riso'] .tarot-card svg {width:100%;height:100%;display:block}
+html[data-theme='riso'] .tarot-card[aria-pressed=true],html[data-theme='riso'] .tarot-card.is-selected{
+  border:2px solid var(--r-red-dark)!important;
+  outline:2px solid var(--r-white);
+  outline-offset:0;
+  background:var(--r-paper);
+  box-shadow:none;
+}
+html[data-theme='riso'] .tarot-card:hover {box-shadow:none;border-color:var(--r-red-dark)}
+html[data-theme='riso'] .tarot-card.is-revealed{background:var(--r-paper);opacity:1;cursor:default}
+html[data-theme='riso'] .reveal-grid .tarot-card:disabled:not(.is-revealed){opacity:.75}
+html[data-theme='riso'] .slot-placeholder,html[data-theme='riso'] .tarot-card.mini .slot-placeholder{
+  border-radius:0;background:var(--r-paper);color:var(--r-ultra);border:1px dashed var(--r-ultra);font-family:var(--sans);font-weight:800;
+}
+html[data-theme='riso'] .deck-stage .actions .btn{min-height:46px}
+html[data-theme='riso'] .deck-controls .status {background:var(--r-paper);padding:5px 9px}
+html[data-theme='riso'] .result-panel .summary-line{
+  border-left:6px solid var(--r-red);
+  border-bottom:1px solid var(--r-ultra);
+  background:var(--r-paper);
+}
+html[data-theme='riso'] .result-card{
+  border:0;
+  border-top:1px solid var(--r-ultra);
+  background:transparent;
+  padding:20px 0;
+}
+html[data-theme='riso'] .result-card h2,html[data-theme='riso'] .result-card h3 {
+  color:var(--r-ultra);
+  font-family:var(--sans);
+}
+html[data-theme='riso'] .result-panel .card-reading{
+  border:1px solid var(--r-ultra);
+  background:var(--r-paper);
+  padding:16px;
+}
+html[data-theme='riso'] .result-panel .card-reading .eyebrow{color:var(--r-red-dark);font-weight:750}
+html[data-theme='riso'] .reveal-grid .card-reading{background:var(--r-paper)}
+html[data-theme='riso'] .chart-data>div{
+  border-radius:0;
+  border:1px solid var(--r-ultra);
+  background:var(--r-paper);
+}
+html[data-theme='riso'] .chart-data dd{
+  color:var(--r-ultra);
+  font-family:var(--sans);
+  font-weight:800;
+}
+html[data-theme='riso'] .reflection{background:var(--r-blue-screen);border:1px solid var(--r-ultra);border-left:6px solid var(--r-red);border-radius:0;padding:18px}
+html[data-theme='riso'] [data-action=rate][aria-pressed=true]:disabled{
+  color:var(--r-white);
+  background:var(--r-ultra);
+  border-color:var(--r-ultra)!important;
+  opacity:1;
+  box-shadow:none;
+}
+html[data-theme='riso'] .site-footer {
+  background:var(--r-ultra);
+  border-top:2px solid var(--r-red);
+  color:var(--r-white);
+  text-align:left;
+  padding:18px max(20px,calc((100vw - var(--max-width))/2));
+}
+html[data-theme='riso'] .site-footer a {color:var(--r-white);text-decoration:underline}
+html[data-theme='riso'] #theme-select{background-color:var(--r-paper);color:var(--r-dark);border-color:var(--r-ultra);border-radius:0}
+html[data-theme='riso'] .theme-switcher,html[data-theme='riso'] [data-theme-switcher]{background:var(--r-paper);color:var(--r-dark);border-radius:0;border-color:var(--r-ultra);box-shadow:none}
+html[data-theme='riso'] [aria-pressed=true]:not(.tarot-card){box-shadow:none}
+@media(max-width:720px){
+  html[data-theme='riso'] .topbar{gap:10px;padding:10px 16px;min-height:60px}
+  html[data-theme='riso'] .brand{font-size:21px}
+  html[data-theme='riso'] .brand-mark{width:31px;height:31px;font-size:23px}
+  html[data-theme='riso'] .nav button{min-height:38px;padding:8px 10px}
+  html[data-theme='riso'] main{padding-top:16px;padding-bottom:32px}
+  html[data-theme='riso'] .hero{
+    grid-template-columns:minmax(0,1fr) minmax(124px,.61fr);
+    gap:8px;
+    padding:14px 0 20px;
+    align-items:center;
+  }
+  html[data-theme='riso'] .hero-copy{border-left:5px solid var(--r-red);padding:5px 0 5px 10px}
+  html[data-theme='riso'] .hero-copy::before{font-size:8px;letter-spacing:.035em;margin-bottom:8px}
+  html[data-theme='riso'] .hero-copy h1{font-size:clamp(24px,6.4vw,36px);line-height:1.21;letter-spacing:-.055em;margin-bottom:9px}
+  html[data-theme='riso'] .hero-copy p{font-size:13px;line-height:1.7}
+  html[data-theme='riso'] .hero-art{border:0;align-self:center;margin-top:0}
+  html[data-theme='riso'] .hero+.section-header{margin:20px 0 12px}
+  html[data-theme='riso'] .mode-grid{grid-template-columns:1fr;gap:0}
+  html[data-theme='riso'] .mode-card,html[data-theme='riso'] .mode-card:nth-child(2){min-height:0;padding:14px 17px 12px}
+  html[data-theme='riso'] .mode-card:nth-child(2){border-top:1px solid var(--r-ultra)}
+  html[data-theme='riso'] .mode-card:first-child::before,html[data-theme='riso'] .mode-card:nth-child(2)::before{margin-bottom:4px}
+  html[data-theme='riso'] .mode-card h2{font-size:24px;margin:5px 0;padding-right:50px}
+  html[data-theme='riso'] .mode-card p{font-size:13px;padding-right:31px;margin-bottom:8px;line-height:1.65}
+  html[data-theme='riso'] .mode-art,html[data-theme='riso'] .mode-b .mode-art{width:37px;height:37px;top:19px;right:18px}
+  html[data-theme='riso'] .mode-glyph,html[data-theme='riso'] .mode-b .mode-glyph{font-size:25px}
+  html[data-theme='riso'] .mode-card .mode-link{margin-top:8px;padding-top:7px}
+  html[data-theme='riso'] .topic-card{padding:12px}
+  html[data-theme='riso'] .topic-card .chip{padding:8px;min-height:40px}
+  html[data-theme='riso'] .panel .section-header h1{font-size:26px}
+  html[data-theme='riso'] .stepper li{gap:4px;font-size:11px}
+  html[data-theme='riso'] .stepper li>span{width:21px;height:21px;font-size:10px}
+  html[data-theme='riso'] .view-content>.panel{padding:15px}
+  html[data-theme='riso'] .view-content>.deck-stage{padding:12px}
+  html[data-theme='riso'] .result-panel .card-reading .tarot-card{width:93px}
+  html[data-theme='riso'] .result-panel .card-reading{padding:12px}
+}
+@media(max-width:390px){
+  html[data-theme='riso'] .hero{grid-template-columns:minmax(0,1fr) minmax(113px,.57fr)}
+  html[data-theme='riso'] .hero-copy p{font-size:12.5px}
+  html[data-theme='riso'] .hero-copy::before{letter-spacing:0}
+  html[data-theme='riso'] .topic-card{padding:9px}
+  html[data-theme='riso'] .stepper li{flex-direction:column}
+  html[data-theme='riso'] .topic-card .chip{font-size:12px;line-height:1.55}
+}
+@media(prefers-reduced-motion:reduce){
+  html[data-theme='riso'] .card-fan .tarot-card,html[data-theme='riso'] .btn{transition:none}
+}
+
+/* V2: spot-color witness marks and quieter single-column type hierarchy. */
+html[data-theme='riso'] .hero-art{position:relative;border-top:1px solid #243fac;border-bottom:1px solid #243fac;padding-block:5px;}
+html[data-theme='riso'] .hero-copy h1{letter-spacing:-.035em;}
+html[data-theme='riso'] .mode-card::after{opacity:.095;}
+html[data-theme='riso'] .mode-card .mode-art{box-shadow:3px 2px 0 #f45857;}
+html[data-theme='riso'] .mode-b .mode-art{box-shadow:3px 2px 0 #243fac;}
+html[data-theme='riso'] .result-panel .card-reading{border-top:2px solid #243fac;box-shadow:2px 0 0 #f4585733;}
+@media(max-width:720px){html[data-theme='riso'] .hero-art{width:100%;padding-block:4px;}html[data-theme='riso'] .hero{grid-template-columns:minmax(0,1fr) minmax(128px,.73fr);gap:10px;}html[data-theme='riso'] .hero-copy p{font-size:13px;}}
+
+/* V3 print grammar: asymmetrical publishing grid and quiet ink. This is not
+   additional decoration: it removes the postcard/faded numeral template. */
+html[data-theme='riso'] {
+ --r-paper:#f3ebde;
+ --r-white:#faf4e9;
+ --r-ultra:#2448a5;
+ --r-dark:#20231f;
+ --r-red:#e9523b;
+ --r-red-dark:#aa3628;
+ --r-blue-screen:#dfe5ea;
+ --bg:var(--r-paper);
+ --bg-deep:#e9e0d1;
+ --surface:var(--r-white);
+ --surface-high:#e4e7eb;
+ --surface-soft:#f1e8d9;
+ --line:#20231f55;
+ --line-gold:#20231f88;
+ --text:var(--r-dark);
+ --muted:#4b4c42;
+ --quiet:#626158;
+ --gold:var(--r-dark);
+ --lavender:var(--r-red-dark);
+ --sage:var(--r-dark);
+ --gold-dark:var(--r-dark);
+ --paper:var(--r-paper);
+ --ink:var(--r-dark);
+ --accent:var(--r-ultra);
+ --on-accent:#fff9ed;
+ --max-width:1120px;
+}
+html[data-theme='riso'] body:before {content:none;background:none}
+html[data-theme='riso'] body {background:var(--r-paper);color:var(--r-dark);line-height:1.7}
+html[data-theme='riso'] .topbar {
+ background:var(--r-paper);border-bottom:1px solid var(--r-dark);min-height:72px;
+}
+html[data-theme='riso'] .topbar:after {content:none}
+html[data-theme='riso'] .brand {color:var(--r-dark);font-size:21px;font-weight:900;letter-spacing:-.025em}
+html[data-theme='riso'] .brand-accent {color:inherit}
+html[data-theme='riso'] .brand-mark {background:var(--r-dark);color:var(--r-white);width:30px;height:30px;font-size:21px}
+html[data-theme='riso'] .nav button,html[data-theme='riso'] .nav .btn.ghost {border:0;color:var(--r-dark)}
+html[data-theme='riso'] .nav button:hover{background:transparent;text-decoration:underline;text-underline-offset:5px;color:var(--r-ultra)}
+html[data-theme='riso'] #theme-select {border-color:var(--r-dark);border-radius:0}
+html[data-theme='riso'] main{padding-top:16px;padding-bottom:33px}
+html[data-theme='riso'] .hero {
+ grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);
+ gap:clamp(32px,5vw,70px);
+ padding:37px 0 34px;
+ border-bottom:1px solid var(--r-dark);
+}
+html[data-theme='riso'] .hero-copy {
+ border-left:0;padding:0 0 10px;
+ align-self:center;
+}
+html[data-theme='riso'] .hero-copy::before {
+ content:"";background:var(--r-red);
+ width:56px;height:9px;margin:0 0 clamp(24px,4vw,51px);
+}
+html[data-theme='riso'] .hero-copy h1 {
+ color:var(--r-dark);font-size:clamp(31px,5.2vw,67px);font-weight:850;
+ letter-spacing:-.045em;line-height:1.14;margin:0 0 24px;
+}
+html[data-theme='riso'] .hero-copy p {
+ color:var(--r-dark);max-width:26rem;font-size:16px;line-height:1.8;margin-bottom:0;
+}
+html[data-theme='riso'] .hero-art {border:0;background:none}
+html[data-theme='riso'] .hero+.section-header {
+ margin:22px 0 0;padding:0 0 11px;border-bottom:1px solid var(--r-dark);
+}
+html[data-theme='riso'] .hero+.section-header::after {content:"01 / 02";color:var(--r-dark);font-weight:400}
+html[data-theme='riso'] .section-header h1,html[data-theme='riso'] .section-header h2 {color:var(--r-dark);letter-spacing:-.025em}
+html[data-theme='riso'] .hero+.section-header h2 {font-size:17px;font-weight:650}
+html[data-theme='riso'] .mode-grid {
+ grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;
+ border:0;border-bottom:1px solid var(--r-dark);margin:0 0 20px;
+}
+html[data-theme='riso'] .mode-card,html[data-theme='riso'] .mode-card:first-child,html[data-theme='riso'] .mode-card:nth-child(2) {
+ background:transparent;border:0;color:var(--r-dark);
+ padding:21px 24px 23px;min-height:0;
+ box-shadow:none;
+}
+html[data-theme='riso'] .mode-card:first-child {padding-left:0;border-right:1px solid var(--r-dark)}
+html[data-theme='riso'] .mode-card:nth-child(2){padding-right:0}
+html[data-theme='riso'] .mode-card:first-child:after,html[data-theme='riso'] .mode-card:nth-child(2):after {content:none;display:none}
+html[data-theme='riso'] .mode-card:first-child:before,html[data-theme='riso'] .mode-card:nth-child(2):before {
+ font:400 13px/1 var(--mono);
+ color:var(--r-dark);margin:0 0 18px;opacity:1;
+}
+html[data-theme='riso'] .mode-card:first-child:before {content:"01"}
+html[data-theme='riso'] .mode-card:nth-child(2):before {content:"02"}
+html[data-theme='riso'] .mode-card .mode-art {
+ background:transparent;border:0;transform:none;top:15px;right:26px;box-shadow:none;
+ width:64px;height:64px;
+ opacity:1;
+}
+html[data-theme='riso'] .mode-card .mode-art::before {
+ content:"";position:absolute;inset:3px;border:0;border-radius:50%;background:var(--r-ultra);
+}
+html[data-theme='riso'] .mode-card .mode-art::after {
+ content:"";position:absolute;inset:22% 7% 22% 51%;border-radius:50% 0 0 50%;background:var(--r-red);mix-blend-mode:multiply;
+}
+html[data-theme='riso'] .mode-card:nth-child(2) .mode-art::before {border-radius:0;background:var(--r-red)}
+html[data-theme='riso'] .mode-card:nth-child(2) .mode-art::after {inset:0 7% 0 54%;border-radius:0;background:var(--r-ultra);transform:rotate(45deg)}
+html[data-theme='riso'] .mode-glyph,html[data-theme='riso'] .mode-b .mode-glyph{display:none}
+html[data-theme='riso'] .mode-card h2 {font-size:clamp(25px,3.1vw,36px);margin:0 0 13px;color:var(--r-dark);padding-right:70px}
+html[data-theme='riso'] .mode-card p {font-size:14px;line-height:1.72;max-width:27rem;min-height:46px;color:var(--r-dark);opacity:1;margin:0 0 15px}
+html[data-theme='riso'] .mode-meta {color:var(--muted);font-size:12px;opacity:1}
+html[data-theme='riso'] .mode-card .mode-link {
+ margin-top:22px;padding:11px 14px;background:var(--r-dark);color:var(--r-white);
+ border:0;width:max-content;min-width:146px;font-weight:600;gap:26px;
+}
+html[data-theme='riso'] .mode-card:first-child .mode-link {background:var(--r-ultra);color:var(--r-white)}
+html[data-theme='riso'] .mode-card:hover {box-shadow:none;filter:none}
+html[data-theme='riso'] .mode-card:hover .mode-link {text-decoration:underline;text-underline-offset:4px}
+html[data-theme='riso'] .privacy-note,html[data-theme='riso'] .notice {
+ border:0;border-left:1px solid var(--r-dark);background:transparent;
+ padding:6px 13px;color:var(--muted);
+}
+html[data-theme='riso'] .status {background:transparent;border:0;color:var(--muted);padding:5px 0}
+html[data-theme='riso'] .status.error {background:#f7ddd1;color:#852d24;padding:10px;border-left:2px solid var(--r-red)}
+html[data-theme='riso'] .status.loading {background:transparent;color:var(--r-dark)}
+html[data-theme='riso'] .stepper {
+ border-bottom:1px solid var(--r-dark);margin-block:17px 34px;gap:0
+}
+html[data-theme='riso'] .stepper li {border-right:0;flex-direction:row;justify-content:flex-start;gap:9px;padding:10px 4px;color:var(--muted)}
+html[data-theme='riso'] .stepper li:not(:first-child){border-left:1px solid var(--line);padding-left:14px}
+html[data-theme='riso'] .stepper li>span {border:0;color:inherit;background:none;outline:none!important;font:400 13px/1 var(--mono)}
+html[data-theme='riso'] .stepper li.active{background:transparent;color:var(--r-dark);border-bottom:3px solid var(--r-red);margin-bottom:-1px}
+html[data-theme='riso'] .stepper li.active>span {color:var(--r-red-dark);background:none;border:0}
+html[data-theme='riso'] .stepper li.done>span{background:transparent;color:var(--r-dark);border:0}
+html[data-theme='riso'] .view-content>.panel,html[data-theme='riso'] .view-content>.deck-stage {
+ background:transparent;border:0;box-shadow:none;
+ padding:0;
+}
+html[data-theme='riso'] .panel>.section-header:first-child {border:0;border-bottom:1px solid var(--r-dark);padding:0 0 14px}
+html[data-theme='riso'] .panel .section-header h1 {font-size:clamp(25px,3.5vw,43px);color:var(--r-dark);font-weight:800}
+html[data-theme='riso'] .section-header {border-bottom:1px solid var(--r-dark)}
+html[data-theme='riso'] .topic-grid {border:0;border-top:1px solid var(--r-dark);border-bottom:1px solid var(--r-dark);gap:0}
+html[data-theme='riso'] .topic-card {border-color:var(--line);background:transparent;padding:19px 14px}
+html[data-theme='riso'] .topic-card .topic-icon {border:0;color:var(--r-ultra);background:transparent;width:auto;height:auto}
+html[data-theme='riso'] .topic-card .chip,html[data-theme='riso'] .chip,html[data-theme='riso'] .chips button {
+ border:1px solid var(--r-dark);background:transparent;color:var(--r-dark);
+}
+html[data-theme='riso'] .topic-card .chip:hover,html[data-theme='riso'] .chip:hover {background:var(--r-blue-screen)}
+html[data-theme='riso'] .message,html[data-theme='riso'] .message.assistant {
+ background:transparent;border:0;border-left:1px solid var(--r-dark);padding-left:16px;
+}
+html[data-theme='riso'] .message.user {background:var(--r-blue-screen);color:var(--r-dark);border:0;border-right:3px solid var(--r-ultra)}
+html[data-theme='riso'] .message.user:before {color:var(--r-dark)}
+html[data-theme='riso'] .composer {background:transparent;border:0;border-top:1px solid var(--r-dark);padding:16px 0}
+html[data-theme='riso'] input,html[data-theme='riso'] select,html[data-theme='riso'] textarea,html[data-theme='riso'] .composer textarea{
+ background:var(--r-white);border:1px solid var(--r-dark);color:var(--r-dark);
+}
+html[data-theme='riso'] input::placeholder,html[data-theme='riso'] textarea::placeholder {color:var(--muted)}
+html[data-theme='riso'] details {background:transparent;border:0;border-top:1px solid var(--r-dark);border-bottom:1px solid var(--r-dark);padding-inline:0}
+html[data-theme='riso'] details summary {color:var(--r-dark)}
+html[data-theme='riso'] .btn.primary,html[data-theme='riso'] button.primary {background:var(--r-ultra);color:var(--r-white);border:1px solid var(--r-ultra)}
+html[data-theme='riso'] .btn.secondary,html[data-theme='riso'] button.secondary {background:transparent;color:var(--r-dark);border-color:var(--r-dark)}
+html[data-theme='riso'] .btn.ghost,html[data-theme='riso'] button.ghost {border:1px solid var(--r-dark);color:var(--r-dark)}
+html[data-theme='riso'] .spread-card,html[data-theme='riso'] .spread-card:has(input:checked) {background:transparent;border:1px solid var(--r-dark)}
+html[data-theme='riso'] .spread-card:has(input:checked) {border-left:5px solid var(--r-red)}
+html[data-theme='riso'] .spread-slots>span {border-color:var(--line);background:transparent;color:var(--r-dark)}
+html[data-theme='riso'] .deck-stage:before {content:none}
+html[data-theme='riso'] .card-fan {background:transparent;border:0;border-block:1px solid var(--r-dark);box-shadow:none}
+html[data-theme='riso'] .tarot-card,html[data-theme='riso'] .tarot-card.is-revealed,html[data-theme='riso'] .tarot-card.is-revealed:disabled {border:1px solid var(--r-dark);background:var(--r-paper)}
+html[data-theme='riso'] .slot-placeholder,html[data-theme='riso'] .tarot-card.mini .slot-placeholder {background:transparent;border:1px dashed var(--r-dark)}
+html[data-theme='riso'] .deck-controls .status{padding:5px 0;background:transparent}
+html[data-theme='riso'] .result-panel .summary-line {background:transparent;border-left:4px solid var(--r-red);border-bottom:0}
+html[data-theme='riso'] .result-card {background:transparent;border:0;border-top:1px solid var(--r-dark);padding:22px 0}
+html[data-theme='riso'] .result-card h2,html[data-theme='riso'] .result-card h3 {color:var(--r-dark)}
+html[data-theme='riso'] .result-panel .card-reading {border:0;border-bottom:1px solid var(--r-dark);padding:20px 0;background:transparent}
+html[data-theme='riso'] .result-panel .card-reading .eyebrow{color:var(--r-red-dark)}
+html[data-theme='riso'] .reveal-grid .card-reading {background:transparent;border:1px solid var(--line)}
+html[data-theme='riso'] .chart-data>div {border:1px solid var(--line);background:transparent}
+html[data-theme='riso'] .chart-data dd{color:var(--r-dark)}
+html[data-theme='riso'] .reflection {border:0;border-left:4px solid var(--r-red);background:transparent;padding:20px}
+html[data-theme='riso'] .site-footer {border-top:1px solid var(--r-dark);background:transparent;color:var(--muted);font-size:11px}
+html[data-theme='riso'] .site-footer a{color:var(--r-dark)}
+@media(max-width:720px){
+ html[data-theme='riso'] .topbar {min-height:60px}
+ html[data-theme='riso'] .brand{font-size:19px}
+ html[data-theme='riso'] .hero{grid-template-columns:minmax(0,.98fr) minmax(115px,.8fr);gap:12px;padding:21px 0 23px;align-items:start}
+ html[data-theme='riso'] .hero-copy{padding:0}
+ html[data-theme='riso'] .hero-copy:before{height:6px;width:36px;margin-bottom:13px}
+ html[data-theme='riso'] .hero-copy h1{font-size:clamp(25px,6.4vw,36px);margin:0 0 10px}
+ html[data-theme='riso'] .hero-copy p{font-size:13px;line-height:1.7}
+ html[data-theme='riso'] .hero-art{margin:0;align-self:start}
+ html[data-theme='riso'] .hero+.section-header{margin-top:19px;padding-bottom:8px}
+ html[data-theme='riso'] .mode-grid{grid-template-columns:1fr}
+ html[data-theme='riso'] .mode-card,html[data-theme='riso'] .mode-card:first-child,html[data-theme='riso'] .mode-card:nth-child(2){padding:13px 0 15px;border:0;min-height:0}
+ html[data-theme='riso'] .mode-card:first-child{border-bottom:1px solid var(--r-dark)}
+ html[data-theme='riso'] .mode-card:first-child:before,html[data-theme='riso'] .mode-card:nth-child(2):before{font-size:11px;margin-bottom:7px}
+ html[data-theme='riso'] .mode-card h2{font-size:24px;margin:0 0 6px;padding-right:52px}
+ html[data-theme='riso'] .mode-card p{min-height:0;padding-right:49px;margin:0 0 8px;font-size:13px;line-height:1.6}
+ html[data-theme='riso'] .mode-card .mode-link{margin-top:8px;padding:8px 12px;min-width:121px}
+ html[data-theme='riso'] .mode-card .mode-art{width:39px;height:39px;right:9px;top:27px}
+ html[data-theme='riso'] .stepper{margin-bottom:20px}
+ html[data-theme='riso'] .stepper li{flex-direction:row;padding:7px 3px;gap:3px;justify-content:center;font-size:11px}
+ html[data-theme='riso'] .stepper li:not(:first-child){padding-left:3px}
+ html[data-theme='riso'] .stepper li>span{font-size:10px}
+ html[data-theme='riso'] .view-content>.panel,html[data-theme='riso'] .view-content>.deck-stage{padding:0}
+ html[data-theme='riso'] .result-panel .card-reading{padding-inline:0}
+}
+
+/* Generated print master + primary spot inks. All interaction remains in DOM. */
+html[data-theme='riso'] {
+ --r-paper:#f3eddf;
+ --r-white:#faf6ec;
+ --r-ultra:#2448a5;
+ --r-dark:#20231f;
+ --r-red:#e63c29;
+ --r-yellow:#f2c928;
+ --r-blue-screen:#e1e6ec;
+}
+html[data-theme='riso'] .mode-card .mode-art {
+ background-image:url('/assets/riso/ui-seal.png');
+ background-position:center;
+ background-repeat:no-repeat;
+ background-size:contain;
+ width:58px;height:58px;
+}
+html[data-theme='riso'] .mode-card:nth-child(2) .mode-art {
+ transform:rotate(90deg);
+}
+html[data-theme='riso'] .mode-card .mode-art::before,
+html[data-theme='riso'] .mode-card .mode-art::after {content:none}
+html[data-theme='riso'] .hero-art{aspect-ratio:600/390}
+html[data-theme='riso'] .hero-art svg{width:100%;height:auto;display:block}
+html[data-theme='riso'] .mode-card:nth-child(2) .mode-link{
+ background:var(--r-yellow);color:var(--r-dark);
+}
+html[data-theme='riso'] .btn.secondary,html[data-theme='riso'] button.secondary {background:var(--r-yellow);color:var(--r-dark);border-color:var(--r-dark)}
+@media(max-width:720px){
+ html[data-theme='riso'] .mode-card .mode-art {width:43px;height:43px}
+}
+
+/* Independent V3 art audit: retain graphic restraint, raise action/readability. */
+html[data-theme='riso'] .mode-grid .mode-card .mode-link{
+ min-height:46px;box-sizing:border-box;
+ padding:10px 15px;display:inline-flex;align-items:center;
+ min-width:156px;border:1px solid #1f211d;line-height:1.3;
+}
+html[data-theme='riso'] .mode-grid .mode-card:nth-child(1) .mode-link{background:#2442a8;color:#fff9e9;border-color:#2442a8}
+html[data-theme='riso'] .mode-grid .mode-card:nth-child(2) .mode-link{background:#f4c727;color:#1f211d;border-color:#c4990e}
+html[data-theme='riso'] .mode-grid .mode-card:hover .mode-link{outline:2px solid #1f211d;outline-offset:2px}
+html[data-theme='riso'] .catalog-progress progress{
+ border:1px solid #222720;appearance:none;display:block;height:8px;
+ background:#f5eee1;border-radius:0;
+}
+html[data-theme='riso'] .catalog-progress progress::-webkit-progress-bar{background:#f5eee1;border-radius:0}
+html[data-theme='riso'] .catalog-progress progress::-webkit-progress-value{background:#2442a8;border-radius:0}
+html[data-theme='riso'] .catalog-progress progress::-moz-progress-bar{background:#2442a8}
+html[data-theme='riso'] .result-panel .card-reading .reading-triad dt{font-weight:800}
+@media(max-width:720px){
+ html[data-theme='riso'] .mode-grid .mode-card .mode-link{min-width:132px}
+ html[data-theme='riso'] .result-panel .card-reading .tarot-card{
+  width:108px;float:left;margin:0 12px 8px 0
+ }
+ html[data-theme='riso'] .result-panel .card-reading .reading-triad{clear:both;margin-top:12px}
+}

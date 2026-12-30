@@ -1,0 +1,993 @@
+{
+  "method": "Default built-in image generation, explicitly referenced base_frame.png for every source sheet, source sheets all inspected and manually equal-grid cropped to unique WebP picture windows",
+  "style_prompt": "Collector-level original late-19th-century art nouveau lithographic fine gold contour, organic botanical patterns, refined anatomy, sage dusty rose teal copper ivory, no typography or shared borders. Main faces/hands in middle of crop. Identical grid cells separated by ivory gutters.",
+  "groups": {
+    "wands-a": {
+      "grid": "3 COLUMNS × 2 ROWS (6 equally sized tall panels), read left to right then down",
+      "scenes": "Ace: a golden blooming branch on a sunlit pedestal; Two: thoughtful silk-robed woman on a garden balcony surveying hills; Three: elegant traveler beside a cliff looking at merchant sails; Four: floral pergola garden party with musicians; Five: group of figures weaving ribbons in exuberant friendly competition; Six: laurel-crowned victor on a horse during a village procession"
+    },
+    "wands-b": {
+      "grid": "4 COLUMNS × 2 ROWS (8 equally sized tall panels), read left to right then down",
+      "scenes": "Seven: woman facing a windy clifftop with courage, holding her flowering staff; Eight: soaring birds and diagonal blooming shoots across a sunrise valley; Nine: tired thoughtful guardian at a garden gateway; Ten: gardener carrying armful of branches along a country path; Page: youthful adult apprentice wearing saffron tunic holding a flowering wooden rod; Knight: mounted adventurer in ochre red riding clothes and floral staff; Queen: elegant mature woman in golden robes with a sunflower, seated with a cat; King: mature king in richly embroidered copper cloak with branch scepter seated among salamander motifs"
+    },
+    "cups-a": {
+      "grid": "3 COLUMNS × 2 ROWS (6 equally sized tall panels), read left to right then down",
+      "scenes": "Ace: water pours from a chalice fountain surrounded by lilies; Two: two adult lovers meet in a blue wisteria garden; Three: three graceful adult women celebrate harvest flowers in ivory gowns; Four: contemplative seated woman under a willow with nearby cups; Five: a solitary person mourning lost petals beside a lake, but two blooming irises remain; Six: nostalgic sweet reunion in a village garden with flower vases"
+    },
+    "cups-b": {
+      "grid": "4 COLUMNS × 2 ROWS (8 equally sized tall panels), read left to right then down",
+      "scenes": "Seven: dreamy woman perceives seven visionary cloud forms, a beautiful study of imagination; Eight: solitary traveler walks away from a fountain toward distant mountains at dusk; Nine: serene joyful woman amid banquet tables and flowers; Ten: two adults and their family in orchard beneath a floral rainbow; Page: thoughtful youthful adult scholar holds a chalice by a reed pool; Knight: idealistic knight on a white horse with blue cloak and chalice; Queen: compassionate regal queen seated beside tranquil sea with ornate chalice; King: gentle dignified mature king wearing deep sea-green robes and golden chalice on courtyard terrace"
+    },
+    "swords-a": {
+      "grid": "3 COLUMNS × 2 ROWS (6 equally sized tall panels), read left to right then down",
+      "scenes": "Ace: upright decorative silver ceremonial sword in ornate olive laurel halo; Two: thoughtful woman with closed eyes and crossed ornamental silver blades sitting at calm sea; Three: decorative red heart emblem surrounded by silver blades, purely heraldic design, no physical injury; Four: sleeping scholar resting in serene chapel below stained-glass tracery; Five: melancholy person on a windy beach beside fallen ceremonial blades; Six: two travelers pass across water in a little ferry at dawn"
+    },
+    "swords-b": {
+      "grid": "4 COLUMNS × 2 ROWS (8 equally sized tall panels), read left to right then down",
+      "scenes": "Seven: clever messenger in windblown cloak carrying wrapped ceremonial silver instruments through a quiet tented market; Eight: a thoughtful woman framed by decorative vertical silver pillars in a mist garden; Nine: sleepless adult woman sitting on a bed with flowing brocade and dark blue iris foliage; Ten: a wilted irises still life beneath new sunrise, an allegory of closure with silver ornaments only; Page: attentive youthful adult scholar in a blue-claret embroidered tunic and ceremonial silver sword; Knight: dignified armored rider on a dapple horse with windblown robes and sheathed sword; Queen: intellectual mature queen wearing moonstone blue and ivory with silver ceremonial sword; King: mature dignified king wearing slate and dark teal robes, seated under an owl and laurel arch"
+    },
+    "pentacles-a": {
+      "grid": "3 COLUMNS × 2 ROWS (6 equally sized tall panels), read left to right then down",
+      "scenes": "Ace: golden pentacle medallion among abundant roses and wheat; Two: young adult juggler balancing two gold pentacle coins with flowing infinity ribbon; Three: artisan, scholar and patron collaborating on an intricate floral stonework window; Four: merchant in gold-olive silk thoughtfully holding a coin, with a city behind; Five: two adult travelers in winter approach a warmly lit stained glass window; Six: generous richly dressed woman gifting bread and coins in a garden courtyard"
+    },
+    "pentacles-b": {
+      "grid": "4 COLUMNS × 2 ROWS (8 equally sized tall panels), read left to right then down",
+      "scenes": "Seven: patient gardener examines foliage and orchard fruit; Eight: craftsman engraves elaborate gold rosette medallions at a workshop; Nine: sophisticated lady with a bird on glove stands among climbing grape vines; Ten: extended family gathering under orchard arches, with golden ornaments; Page: youthful adult scholar examining a golden pentacle with a wheat-field backdrop; Knight: patient mounted farmer holding a golden seal amid plowed fields; Queen: grounded mature queen wearing moss-gold embroidered robes cradles a gold disc in a flourishing garden; King: prosperous mature king wearing gold-green brocade, seated under a grapevine arch"
+    }
+  },
+  "minor_illustrations": [
+    {
+      "asset": "minor-cups-01.webp",
+      "crop": [
+        5,
+        5,
+        507,
+        507
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-c92dc050-0804-4355-b24f-01aee469e65c.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "4e3b791c7ad0bafc78b22a0cb9f1e50c1c285cf70f7035775e33e4351cef1d92"
+    },
+    {
+      "asset": "minor-cups-02.webp",
+      "crop": [
+        517,
+        5,
+        1019,
+        507
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-c92dc050-0804-4355-b24f-01aee469e65c.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "a799507bb91d2e3120c5547b271e2982da54ed0446c3d113f67d6074c1503f90"
+    },
+    {
+      "asset": "minor-cups-03.webp",
+      "crop": [
+        1029,
+        5,
+        1531,
+        507
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-c92dc050-0804-4355-b24f-01aee469e65c.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "aea937f287c722fed82601d11a7c5de782b0357c9da255d75753c53c6baa4287"
+    },
+    {
+      "asset": "minor-cups-04.webp",
+      "crop": [
+        5,
+        517,
+        507,
+        1019
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-c92dc050-0804-4355-b24f-01aee469e65c.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "e802f658df1e0b729397070d1f6b46b53c3d791888c74c65e1e3a2471a6f1c25"
+    },
+    {
+      "asset": "minor-cups-05.webp",
+      "crop": [
+        517,
+        517,
+        1019,
+        1019
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-c92dc050-0804-4355-b24f-01aee469e65c.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "38b3d3b3bb9b54251aa4bb31857e11f3b4332f684e04460f68c3399f62241d6f"
+    },
+    {
+      "asset": "minor-cups-06.webp",
+      "crop": [
+        1029,
+        517,
+        1531,
+        1019
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-c92dc050-0804-4355-b24f-01aee469e65c.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "4e98069f49ae49de1a40787b1266ef9bc0821c6c742e1e5304af33e2a8a1a2a0"
+    },
+    {
+      "asset": "minor-cups-07.webp",
+      "crop": [
+        5,
+        5,
+        379,
+        507
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "adfc9e32de13d151113f3119087a9092061a195ca394b05574f15e5ed88fa995"
+    },
+    {
+      "asset": "minor-cups-08.webp",
+      "crop": [
+        389,
+        5,
+        763,
+        507
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "513f58347ce2672bc8dbac1e128ce864231b6558203c4d26e56c9c3042a4379e"
+    },
+    {
+      "asset": "minor-cups-09.webp",
+      "crop": [
+        773,
+        5,
+        1147,
+        507
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "e214b95052011eb6ac2a7265551fc19363ac95eae46c8f4768fe989849496f39"
+    },
+    {
+      "asset": "minor-cups-10.webp",
+      "crop": [
+        1157,
+        5,
+        1531,
+        507
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "a5acc06b53cf8e1f86e706a73a7987106a62aaa725a6bf9c7c57668de76e700d"
+    },
+    {
+      "asset": "minor-cups-11.webp",
+      "crop": [
+        5,
+        517,
+        379,
+        1019
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "179e3e2f395534d87c751ae5d96739aea807ee12fb12450423d47ab1e3bd1f76"
+    },
+    {
+      "asset": "minor-cups-12.webp",
+      "crop": [
+        389,
+        517,
+        763,
+        1019
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "4721e9c47c696161f3c57f6289f17c3656bb3e62e40e91afd992ddaa249c5de7"
+    },
+    {
+      "asset": "minor-cups-13.webp",
+      "crop": [
+        773,
+        517,
+        1147,
+        1019
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "7b30cd2b0004a6abcec165d6ce7edf0d33210b1674c6b20ec2e86fb7e73f4493"
+    },
+    {
+      "asset": "minor-cups-14.webp",
+      "crop": [
+        1157,
+        517,
+        1531,
+        1019
+      ],
+      "size": [
+        374,
+        502
+      ],
+      "source": "exec-51eb61bc-41d4-49e8-b526-806bd992c061.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "d93d68d1b0acfa9a787ffa4d193922a65cff94aedb2bc13447c6d87e4cd7fbbb"
+    },
+    {
+      "asset": "minor-pentacles-01.webp",
+      "crop": [
+        4,
+        4,
+        508,
+        508
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b5f43dac-894e-4afe-8518-34b64d6237a5.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "dcaec4f5b3bd8e144f60fb33eeeccbdcdfb334a89514e9c1372e448e7d569aa6"
+    },
+    {
+      "asset": "minor-pentacles-02.webp",
+      "crop": [
+        516,
+        4,
+        1020,
+        508
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b5f43dac-894e-4afe-8518-34b64d6237a5.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "41eb7a8908a1015b5e0d099a68abeb0af726ebb36f6d12a6ff6e95928ef41a6d"
+    },
+    {
+      "asset": "minor-pentacles-03.webp",
+      "crop": [
+        1028,
+        4,
+        1532,
+        508
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b5f43dac-894e-4afe-8518-34b64d6237a5.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "1f3ae48ed1a9efe854c39e720635e0adcfb3cf402fe7d2790ba4695a93311c0c"
+    },
+    {
+      "asset": "minor-pentacles-04.webp",
+      "crop": [
+        4,
+        516,
+        508,
+        1020
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b5f43dac-894e-4afe-8518-34b64d6237a5.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "e295f3d7d989de33e119f75feeb3d88e5acefdf6b2997c8c812b5f5b1a89a80b"
+    },
+    {
+      "asset": "minor-pentacles-05.webp",
+      "crop": [
+        516,
+        516,
+        1020,
+        1020
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b5f43dac-894e-4afe-8518-34b64d6237a5.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "867fea0721fae6a0555f1e7beb09f51f7dec923fb301468837533f4f4b9eae45"
+    },
+    {
+      "asset": "minor-pentacles-06.webp",
+      "crop": [
+        1028,
+        516,
+        1532,
+        1020
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b5f43dac-894e-4afe-8518-34b64d6237a5.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "a9a765a6ea372874251862f69e92599f744669730191cd2c8686baf3bf123b59"
+    },
+    {
+      "asset": "minor-pentacles-07.webp",
+      "crop": [
+        4,
+        4,
+        380,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "60d79b0cfb1fbcf98476ef0226d635869dd3039dd64facea2e140d120ced64ec"
+    },
+    {
+      "asset": "minor-pentacles-08.webp",
+      "crop": [
+        388,
+        4,
+        764,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "0cb4ce77b6f79003b85130b526f12dd2b4417b63196f659ae7d4e70af786a55a"
+    },
+    {
+      "asset": "minor-pentacles-09.webp",
+      "crop": [
+        772,
+        4,
+        1148,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "5a1ed646350fa20c88090743caa708e9d4f3b9d2898d71300b5eb07332c04036"
+    },
+    {
+      "asset": "minor-pentacles-10.webp",
+      "crop": [
+        1156,
+        4,
+        1532,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "88ce98216a71eee401fe93d35ac375fe042ed3674f898254cf2ce1cb2bc03038"
+    },
+    {
+      "asset": "minor-pentacles-11.webp",
+      "crop": [
+        4,
+        516,
+        380,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "69e6c47961076c321d443f1bddb2c224fadc0083237f432934b3f61867976a64"
+    },
+    {
+      "asset": "minor-pentacles-12.webp",
+      "crop": [
+        388,
+        516,
+        764,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "49a026d6cf91ce09de703651ec5262ffa36009009a0426a2e774a664e8022256"
+    },
+    {
+      "asset": "minor-pentacles-13.webp",
+      "crop": [
+        772,
+        516,
+        1148,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "1dd7c0a333018f815672c9eb1452fd3a62b06a3dd05124f740938966596215f5"
+    },
+    {
+      "asset": "minor-pentacles-14.webp",
+      "crop": [
+        1156,
+        516,
+        1532,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-f7ecbd49-71d6-466e-8b51-0313bddb18a9.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "7354d00fb8e77ff57e0dd164820f05507cc0bac243b6408c96c7a3119997f955"
+    },
+    {
+      "asset": "minor-swords-01.webp",
+      "crop": [
+        5,
+        5,
+        507,
+        507
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-40d285a1-7923-49ff-8ab8-f3333211de09.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "12138706ad5ec9f56da0af33ff3a33ee1dcbb6976370ee6ffa55d0b857f617ff"
+    },
+    {
+      "asset": "minor-swords-02.webp",
+      "crop": [
+        517,
+        5,
+        1019,
+        507
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-40d285a1-7923-49ff-8ab8-f3333211de09.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "1e620fa751ecf52ddcaa784dcf93b32ddd5dd65bdb2c4fcc0fef5536fe8ed3e4"
+    },
+    {
+      "asset": "minor-swords-03.webp",
+      "crop": [
+        1029,
+        5,
+        1531,
+        507
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-40d285a1-7923-49ff-8ab8-f3333211de09.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "47416891679245a8322e85d21f939534068a11ffd4af6602db5706af87b058b7"
+    },
+    {
+      "asset": "minor-swords-04.webp",
+      "crop": [
+        5,
+        517,
+        507,
+        1019
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-40d285a1-7923-49ff-8ab8-f3333211de09.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "0200b4fdcd5235a436e2a7c0c9a1bba2d784c93f9044bcec23a62690301dc750"
+    },
+    {
+      "asset": "minor-swords-05.webp",
+      "crop": [
+        517,
+        517,
+        1019,
+        1019
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-40d285a1-7923-49ff-8ab8-f3333211de09.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "b129a9ebd53c01854d1986a96826619cd4dcd0eb90eb25606afc2438b866aae2"
+    },
+    {
+      "asset": "minor-swords-06.webp",
+      "crop": [
+        1029,
+        517,
+        1531,
+        1019
+      ],
+      "size": [
+        502,
+        502
+      ],
+      "source": "exec-40d285a1-7923-49ff-8ab8-f3333211de09.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "c7033e15a899303761603af232809afd9ac946d3dcdce3956c330d45545eeb9c"
+    },
+    {
+      "asset": "minor-swords-07.webp",
+      "crop": [
+        5,
+        5,
+        439,
+        439
+      ],
+      "size": [
+        434,
+        434
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "02d220cc3593bc2c95a90db063a92c24c6192a5e9f4916c98600073bb277ab93"
+    },
+    {
+      "asset": "minor-swords-08.webp",
+      "crop": [
+        449,
+        5,
+        882,
+        439
+      ],
+      "size": [
+        433,
+        434
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "99b090fa47dab862bb5d7fd6d3e739af7eb0c4b8131ab8647ff440f4d32802ad"
+    },
+    {
+      "asset": "minor-swords-09.webp",
+      "crop": [
+        892,
+        5,
+        1325,
+        439
+      ],
+      "size": [
+        433,
+        434
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "94dea58030083a7563230d6a89a5c8f2a94bed2110580d46cdc41b987ac2703d"
+    },
+    {
+      "asset": "minor-swords-10.webp",
+      "crop": [
+        1335,
+        5,
+        1769,
+        439
+      ],
+      "size": [
+        434,
+        434
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "39e365a04f77015a2905adbeddee43ffad551c005785e91a0673b53ac52c5ba9"
+    },
+    {
+      "asset": "minor-swords-11.webp",
+      "crop": [
+        5,
+        449,
+        439,
+        882
+      ],
+      "size": [
+        434,
+        433
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "36f8603362bb5277ad6aa564ee9b5305ac81907e01c1a4d37e603aadbd2e2751"
+    },
+    {
+      "asset": "minor-swords-12.webp",
+      "crop": [
+        449,
+        449,
+        882,
+        882
+      ],
+      "size": [
+        433,
+        433
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "b61559ac0df335ac090353e3ab257d4b4dd4ea97246a5bb7112b9151af2e24aa"
+    },
+    {
+      "asset": "minor-swords-13.webp",
+      "crop": [
+        892,
+        449,
+        1325,
+        882
+      ],
+      "size": [
+        433,
+        433
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "68b8f440edef228472304a77411bda7898637bb8d7b1ca451e6aec918f034ec8"
+    },
+    {
+      "asset": "minor-swords-14.webp",
+      "crop": [
+        1335,
+        449,
+        1769,
+        882
+      ],
+      "size": [
+        434,
+        433
+      ],
+      "source": "exec-dfc9092f-0c42-4687-aa73-1a1c12ded9f3.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "a5439406df0d961ce9b8ee74c2be4a05ee1d550cdc1867e72b5608df7b1d2504"
+    },
+    {
+      "asset": "minor-wands-01.webp",
+      "crop": [
+        4,
+        4,
+        508,
+        508
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b6b76615-4860-4244-8cec-848f4d21d889.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "ddfb4ffd4fe6adfddbca83da42411bd7562987052f935bcc3f43e04cc25a72a9"
+    },
+    {
+      "asset": "minor-wands-02.webp",
+      "crop": [
+        516,
+        4,
+        1020,
+        508
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b6b76615-4860-4244-8cec-848f4d21d889.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "1d8e84db82c9af3ad2ed06c338fe3c1a72104d622ddfcfc22a9a8ff4bc5a7bab"
+    },
+    {
+      "asset": "minor-wands-03.webp",
+      "crop": [
+        1028,
+        4,
+        1532,
+        508
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b6b76615-4860-4244-8cec-848f4d21d889.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "45ff05230516cf7e7d9af2e78fd4aa664394c412086ca9d82308954710a78e8c"
+    },
+    {
+      "asset": "minor-wands-04.webp",
+      "crop": [
+        4,
+        516,
+        508,
+        1020
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b6b76615-4860-4244-8cec-848f4d21d889.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "a5de7409b7ba5ec1a96f90365e480cf7def10f7665d970b63bd105e2979073dc"
+    },
+    {
+      "asset": "minor-wands-05.webp",
+      "crop": [
+        516,
+        516,
+        1020,
+        1020
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b6b76615-4860-4244-8cec-848f4d21d889.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "24d950aeb6aa1e7a69ff1de3972c35f965fa4debe21dd7c59ba46fc852ef0555"
+    },
+    {
+      "asset": "minor-wands-06.webp",
+      "crop": [
+        1028,
+        516,
+        1532,
+        1020
+      ],
+      "size": [
+        504,
+        504
+      ],
+      "source": "exec-b6b76615-4860-4244-8cec-848f4d21d889.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "31b079ff43470c47992e61d1033693feae2af00a7bc365b9edb4a41294c17697"
+    },
+    {
+      "asset": "minor-wands-07.webp",
+      "crop": [
+        4,
+        4,
+        380,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "39d0b144fd2015f851d3f2ab8de7259a38e641361f5b5e286db0306390ebf5d2"
+    },
+    {
+      "asset": "minor-wands-08.webp",
+      "crop": [
+        388,
+        4,
+        764,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "8372860b226214100e73af9eb90be36e4df83bbffe54c6cef97a40bb997b43bc"
+    },
+    {
+      "asset": "minor-wands-09.webp",
+      "crop": [
+        772,
+        4,
+        1148,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "6c891339fcd618547ca661abaa2d407fa517ee979a9548b80d698cdcd1c6a467"
+    },
+    {
+      "asset": "minor-wands-10.webp",
+      "crop": [
+        1156,
+        4,
+        1532,
+        508
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "57dcd6bce600091fd7dfdae80fd81fd6d3eb2e68c5e2407ff5fe34c891b8c8c4"
+    },
+    {
+      "asset": "minor-wands-11.webp",
+      "crop": [
+        4,
+        516,
+        380,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "03c90ef171ad1c64fb55425303cdc7541a119bd49c95d873fbb4000ba9a0de40"
+    },
+    {
+      "asset": "minor-wands-12.webp",
+      "crop": [
+        388,
+        516,
+        764,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "fd07155a6906e83f6395605a0952e34f688ba11119defcc95e50b3f9a71a0ff1"
+    },
+    {
+      "asset": "minor-wands-13.webp",
+      "crop": [
+        772,
+        516,
+        1148,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "4aeaac98d21746b336099641098cdd6a1f922a76df75570587a0aed1b8030604"
+    },
+    {
+      "asset": "minor-wands-14.webp",
+      "crop": [
+        1156,
+        516,
+        1532,
+        1020
+      ],
+      "size": [
+        376,
+        504
+      ],
+      "source": "exec-a3adb195-66ab-44e2-b0f7-5c1eeb16d80f.png",
+      "reference": "base_frame.png",
+      "visual_verified": true,
+      "sha256": "3556b2ded5733bdc558cda2d4346e14eb9e31c9610f851dc3572521fb887b533"
+    }
+  ],
+  "limits": "Illustrative narratives have varying incidental prop counts; exact traditional card counts are shown as hand-written SVG suit engravings on separate index strip. Crop dimensions vary between ~374 and 504 pixels; imagery is not a high-DPI print edition. Court figures share a deliberate period palette and posture typology but each asset is individually composed."
+}

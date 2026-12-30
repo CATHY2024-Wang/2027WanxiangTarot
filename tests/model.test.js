@@ -17,7 +17,7 @@ test('mock compatible model returns wrong card first; retry preserves locked car
    const payload=JSON.parse(s);
    assert.equal(payload.model,'test-only');
    assert.ok(payload.messages[0].content.includes('不允许更换卡牌'));
-   const response={opening:'问候',overall:'综合',synthesis:'牌阵',reflection:'思考',followups:['下一步？'],cardReadings:cards.map(({id,name,orientation,slot})=>({id,name,orientation,slot,text:'解释'}))};
+   const response={opening:'问候',overall:'综合',synthesis:'牌阵',reflection:'思考',followups:['下一步？'],cardReadings:cards.map(({id,name,orientation,slot})=>({id,name,orientation,slot,image:'帘幕上的月光',projection:'哪一点信息还没弄清楚？',action:'写下一个可以核实的问题。',text:'解释'}))};
    if(mode==='fail'||calls===1)response.cardReadings[0].id='WRONG';
    res.setHeader('Content-Type','application/json');
    res.end(JSON.stringify({choices:[{message:{content:JSON.stringify(response)}}]}));
@@ -32,6 +32,9 @@ test('mock compatible model returns wrong card first; retry preserves locked car
   assert.equal(reading.engine,'llm');assert.equal(calls,2);
   assert.equal(reading.cardReadings[0].id,cards[0].id);
   assert.equal(reading.cardReadings[0].slot,cards[0].slot);
+  assert.equal(reading.cardReadings[0].image,'帘幕上的月光');
+  assert.equal(reading.cardReadings[0].projection,'哪一点信息还没弄清楚？');
+  assert.equal(reading.cardReadings[0].action,'写下一个可以核实的问题。');
   mode='fail';calls=0;
   const fallback=await generate(session,'B');
   assert.equal(fallback.engine,'rules');assert.equal(fallback.fallback,true);assert.equal(calls,2);

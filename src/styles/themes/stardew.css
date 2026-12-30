@@ -1,0 +1,393 @@
+/* Wanxiang / Stardew-inspired pastoral 16-bit theme. Original art and UI. */
+html[data-theme='stardew'] {
+  color-scheme: light;
+  --paper:#fff4d8;
+  --ink:#3d251e;
+  --accent:#50764b;
+  --surface:#ffebbe;
+  --surface-high:#f8dca4;
+  --surface-soft:#fff1d2;
+  --line:#9a7047;
+  --line-gold:#956335;
+  --gold:#80542d;
+  --gold-dark:#66401e;
+  --lavender:#6e665c;
+  --sage:#476649;
+  --text:#3d251e;
+  --muted:#72543b;
+  --quiet:#845d42;
+  --bg:#f2e0b8;
+  --bg-deep:#e6ca96;
+  --radius:4px;
+  --shadow:0 4px 0 #8c6039;
+  --serif:"Noto Serif SC","Noto Serif CJK SC","Songti SC",serif;
+  --sans:"Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",system-ui,sans-serif;
+}
+html[data-theme='stardew'] body{
+  color:var(--ink);background:#f5e5c1;
+  background-image:linear-gradient(90deg,#b89b6a13 1px,transparent 1px),linear-gradient(#b89b6a12 1px,transparent 1px);
+  background-size:12px 12px;
+  font-family:var(--sans);
+}
+html[data-theme='stardew'] body::before{display:none}
+html[data-theme='stardew'] .topbar,
+html[data-theme='stardew'] .site-header,
+html[data-theme='stardew'] .app-header{
+  background:repeating-linear-gradient(0deg,#edc98e 0 4px,#e8bd80 4px 5px,#edc98e 5px 19px);
+  color:var(--ink);border-bottom:4px solid #835536;box-shadow:0 2px 0 #bc8b52;backdrop-filter:none;
+}
+html[data-theme='stardew'] .brand{color:#3d251e}
+html[data-theme='stardew'] .brand-mark,
+html[data-theme='stardew'] .brand-symbol{color:#704326;background:#f9e3af;border:2px solid #80542d;border-radius:3px;box-shadow:inset 0 0 0 2px #fdf0c6}
+html[data-theme='stardew'] .brand small{color:#694324}
+html[data-theme='stardew'] .nav .btn,
+html[data-theme='stardew'] .nav button,
+html[data-theme='stardew'] .theme-switcher button,
+html[data-theme='stardew'] .theme-trigger{
+  color:var(--ink);background:#f7dfad;border:2px solid #9a7047;border-radius:3px;box-shadow:0 2px 0 #8f603d;
+}
+html[data-theme='stardew'] .hero{
+  background:#f0e8c6;isolation:isolate;overflow:hidden;border:3px solid #50764b;
+  border-radius:5px;box-shadow:inset 0 0 0 3px #dce4bc,0 4px 0 #426249;
+  margin-bottom:28px;padding:clamp(35px,6vw,82px) 5%;
+}
+html[data-theme='stardew'] .hero-copy{z-index:2;max-width:60%;text-shadow:0 1px #fff8e9}
+html[data-theme='stardew'] .hero h1{color:#3d251e;font-weight:800;font-family:var(--serif)}
+html[data-theme='stardew'] .hero p{color:#674831;font-size:16px;font-weight:500}
+html[data-theme='stardew'] .hero-art{inset:0;width:100%;height:100%;transform:none;opacity:1;z-index:-1}
+html[data-theme='stardew'] .hero-art svg{width:100%;height:100%;display:block;object-fit:cover}
+html[data-theme='stardew'] .mode-grid{gap:18px}
+html[data-theme='stardew'] .mode-card,
+html[data-theme='stardew'] .mode-card:nth-child(2){
+  color:var(--ink);background:linear-gradient(#ffe6ad,#fff1d0 18%,#ffe9b9);
+  border:3px solid #875a35;border-radius:4px;box-shadow:inset 0 0 0 2px #fdf2c9,0 5px 0 #8c6039;
+  padding:24px 22px;
+}
+html[data-theme='stardew'] .mode-card::after{display:none}
+html[data-theme='stardew'] .mode-a{border-top:8px solid #bd734f}
+html[data-theme='stardew'] .mode-b{border-top:8px solid #6d8952}
+html[data-theme='stardew'] .mode-art,
+html[data-theme='stardew'] .mode-b .mode-art{
+  background:#fbe5ac;color:#a9653d;border:3px solid #ad7c46;border-radius:3px;
+  box-shadow:0 0 0 2px #f7efbd,0 3px 0 #8c6039;
+}
+html[data-theme='stardew'] .mode-b .mode-art{color:#50764b;border-color:#658452;background:#e3e2b4;box-shadow:0 0 0 2px #fff0be,0 3px 0 #597144}
+html[data-theme='stardew'] .mode-glyph,
+html[data-theme='stardew'] .mode-stars{color:#a9653d}
+html[data-theme='stardew'] .mode-b .mode-glyph,
+html[data-theme='stardew'] .mode-b .mode-stars{color:#50764b}
+html[data-theme='stardew'] .mode-card h2{font-family:var(--serif);font-weight:800}
+html[data-theme='stardew'] .mode-card p,
+html[data-theme='stardew'] .mode-meta{color:var(--muted)}
+html[data-theme='stardew'] .mode-link,
+html[data-theme='stardew'] .mode-b .mode-link{color:#50764b;border-top:2px dashed #bf9966;font-weight:700}
+html[data-theme='stardew'] .panel,
+html[data-theme='stardew'] .card,
+html[data-theme='stardew'] .form-card,
+html[data-theme='stardew'] .summary-card,
+html[data-theme='stardew'] .result-card,
+html[data-theme='stardew'] .spread-card,
+html[data-theme='stardew'] .reading-card,
+html[data-theme='stardew'] .profile-card,
+html[data-theme='stardew'] .form-panel,
+html[data-theme='stardew'] .info-card,
+html[data-theme='stardew'] .notice{
+  color:var(--ink);background:#fff0cb;border:2px solid #b08754;border-radius:4px;
+  box-shadow:inset 0 0 0 2px #fff8e3,0 3px 0 #d8b67c;
+}
+html[data-theme='stardew'] .view-content>.panel{border:3px solid #956239;background:#fff4db;box-shadow:inset 0 0 0 3px #efd5a4,0 4px 0 #aa7547}
+html[data-theme='stardew'] .topic-card,
+html[data-theme='stardew'] .topic,
+html[data-theme='stardew'] .topic-btn,
+html[data-theme='stardew'] .question-card{background:#f8dfaa;border:2px solid #b68a52;border-radius:3px;color:var(--ink);box-shadow:0 2px #d7b277}
+html[data-theme='stardew'] .topic-icon{color:#5c7e4b;font-weight:bold}
+html[data-theme='stardew'] .topic-card .chip,
+html[data-theme='stardew'] .chip,
+html[data-theme='stardew'] .quick-replies button,
+html[data-theme='stardew'] .suggestions button,
+html[data-theme='stardew'] .chips button,
+html[data-theme='stardew'] .question-chips button{
+  color:var(--ink);background:#fff4d6;border:1px solid #b68a52;border-radius:2px;
+}
+html[data-theme='stardew'] .chip:hover,
+html[data-theme='stardew'] .topic-card .chip:hover{background:#f4e3ad;border-color:#8b6440}
+html[data-theme='stardew'] .btn,
+html[data-theme='stardew'] button.primary,
+html[data-theme='stardew'] button.secondary,
+html[data-theme='stardew'] button.ghost,
+html[data-theme='stardew'] .button,
+html[data-theme='stardew'] .cta,
+html[data-theme='stardew'] .primary-btn,
+html[data-theme='stardew'] .secondary-btn{
+  font-family:var(--sans);color:var(--ink);background:#f4d69b;
+  border:2px solid #9e7047;border-radius:3px;box-shadow:0 2px 0 #956b43,inset 0 0 0 1px #fff1cf;
+}
+html[data-theme='stardew'] .btn.primary,
+html[data-theme='stardew'] button.primary,
+html[data-theme='stardew'] .primary-btn,
+html[data-theme='stardew'] .cta{color:#fff9e8;background:#4c724a;border-color:#3d5638;box-shadow:0 3px 0 #30462e,inset 0 0 0 2px #75925b}
+html[data-theme='stardew'] .btn.secondary,
+html[data-theme='stardew'] button.secondary{background:#fae6b6;color:#563821;border-color:#ab7b44}
+html[data-theme='stardew'] .btn.ghost,
+html[data-theme='stardew'] button.ghost{color:#725033;background:#fff4d4;border-color:#bd945e;box-shadow:none}
+html[data-theme='stardew'] input,
+html[data-theme='stardew'] select,
+html[data-theme='stardew'] textarea{
+ color:#3d251e;background:#fff9e7;border:2px solid #b48c54;border-radius:3px;box-shadow:inset 0 2px #ecd5a6;
+}
+html[data-theme='stardew'] input::placeholder,
+html[data-theme='stardew'] textarea::placeholder{color:#8d6b4a}
+html[data-theme='stardew'] input:focus,
+html[data-theme='stardew'] textarea:focus,
+html[data-theme='stardew'] select:focus{border-color:#55794b;box-shadow:0 0 0 2px #a0b57a}
+html[data-theme='stardew'] input[type=checkbox],
+html[data-theme='stardew'] input[type=radio]{accent-color:#4f7649;box-shadow:none}
+html[data-theme='stardew'] .message,
+html[data-theme='stardew'] .chat-message,
+html[data-theme='stardew'] .bubble{
+  color:#3d251e;background:#f7dfa8;border:2px solid #a57a49;border-radius:3px;box-shadow:2px 2px 0 #dfbd80;
+}
+html[data-theme='stardew'] .message.user,
+html[data-theme='stardew'] .chat-message.user,
+html[data-theme='stardew'] .bubble.user,
+html[data-theme='stardew'] .user-message{color:#31472d;background:#dce4b7;border-color:#82965d;box-shadow:2px 2px 0 #b8c58d}
+html[data-theme='stardew'] .composer,
+html[data-theme='stardew'] .chat-input,
+html[data-theme='stardew'] .input-row{color:var(--ink);background:#f6deab;border:2px solid #b28a54;border-radius:3px;backdrop-filter:none}
+html[data-theme='stardew'] .composer textarea,
+html[data-theme='stardew'] .composer input,
+html[data-theme='stardew'] .chat-input textarea{background:#fff9e7;border-color:#b68a52}
+html[data-theme='stardew'] .badge,
+html[data-theme='stardew'] .pill,
+html[data-theme='stardew'] .tag{color:#624223;border-color:#d0a661;background:#f8e4b0}
+html[data-theme='stardew'] .spread-card{background:#ffedc2}
+html[data-theme='stardew'] .spread-card:has(input:checked),
+html[data-theme='stardew'] .spread-card:has(input:checked):hover{background:#dce4b2;border-color:#5b8150!important;box-shadow:0 0 0 1px #7c9b5b,inset 0 0 0 2px #eef0c9}
+html[data-theme='stardew'] .spread-slots>span{color:#65462a;background:#fff1c9;border-color:#bc9969;border-radius:2px}
+html[data-theme='stardew'] .stepper li span{border:2px solid #b28a54;color:#79532d;background:#f8e5bb;border-radius:3px}
+html[data-theme='stardew'] .stepper li.active span,
+html[data-theme='stardew'] .stepper li.done span{color:#fff9e4;background:#5b8050;border-color:#4b6d42}
+html[data-theme='stardew'] .deck-stage,
+html[data-theme='stardew'] .deck-area,
+html[data-theme='stardew'] .draw-stage,
+html[data-theme='stardew'] .deck-container{
+  background:repeating-linear-gradient(0deg,#f0d5a1 0 3px,#eac996 3px 5px,#f0d5a1 5px 25px);
+  color:#3d251e;border-color:#a4784b;
+}
+html[data-theme='stardew'] .deck-stage::before,
+html[data-theme='stardew'] .deck-area::before{border:2px dashed #bd9b64;box-shadow:none}
+html[data-theme='stardew'] .card-fan,
+html[data-theme='stardew'] .deck-fan,
+html[data-theme='stardew'] .deck-cards{background:#caad77;box-shadow:inset 0 3px #ad8958;border:2px solid #947049;border-radius:3px;scrollbar-color:#8f7048 #e7c58f}
+html[data-theme='stardew'] .tarot-card,
+html[data-theme='stardew'] .tarot-back,
+html[data-theme='stardew'] .tarot-face,
+html[data-theme='stardew'] .card-back,
+html[data-theme='stardew'] .deck-card,
+html[data-theme='stardew'] .draw-card{background:#f3d59d;color:#3d251e;border:1px solid #65452e;border-radius:2px;box-shadow:0 4px 0 #62442c88}
+html[data-theme='stardew'] .tarot-card svg,
+html[data-theme='stardew'] .hero-art svg{image-rendering:pixelated}
+html[data-theme='stardew'] .tarot-card.is-revealed,
+html[data-theme='stardew'] .tarot-card.is-revealed:disabled{background:#ffedbd;opacity:1}
+html[data-theme='stardew'] .tarot-card.selected,
+html[data-theme='stardew'] .tarot-card[aria-pressed=true],
+html[data-theme='stardew'] .tarot-card.is-selected{border:2px solid #fff0b2!important;box-shadow:0 0 0 2px #547b4a,0 5px 0 #3e603b!important}
+html[data-theme='stardew'] .slot-placeholder,
+html[data-theme='stardew'] .empty-card,
+html[data-theme='stardew'] .empty-slot{background:#e5c48c;border:2px dashed #9a7344;color:#77502d;border-radius:3px}
+html[data-theme='stardew'] .result-summary,
+html[data-theme='stardew'] .overall-reading,
+html[data-theme='stardew'] .synthesis,
+html[data-theme='stardew'] .card-reading,
+html[data-theme='stardew'] .result-section{background:#fff0cc;border:2px solid #c0945d;color:var(--ink);border-radius:3px}
+html[data-theme='stardew'] .reflection,
+html[data-theme='stardew'] .reflection-box,
+html[data-theme='stardew'] .callout{background:#e7e9bf;border-left:5px solid #64804c;color:#34452b}
+html[data-theme='stardew'] .summary-line{background:#f3deb2;border-left:4px solid #7e8b50}
+html[data-theme='stardew'] .chart-data>div{background:#f4dfac;border:2px solid #c0955d;color:#3d251e;border-radius:2px}
+html[data-theme='stardew'] .chart-data dd{color:#506d43}
+html[data-theme='stardew'] .status,
+html[data-theme='stardew'] .notice,
+html[data-theme='stardew'] .privacy-note,
+html[data-theme='stardew'] .disclaimer{color:#72543b;background:#f6e3ba;border:1px solid #c7a473;border-radius:3px}
+html[data-theme='stardew'] .status.error{color:#943a2d;background:#fce1c8;border-color:#b85c42}
+html[data-theme='stardew'] .error,
+html[data-theme='stardew'] .error-text{color:#943a2d}
+html[data-theme='stardew'] details{background:#f8e6bd;border:1px solid #c6a271;border-radius:3px;color:var(--muted)}
+html[data-theme='stardew'] details summary{color:#5c713f;font-weight:700}
+html[data-theme='stardew'] footer,
+html[data-theme='stardew'] .site-footer{color:#78583b;border-top:2px solid #c09860;background:#e9cc9e}
+html[data-theme='stardew'] :focus-visible{outline:3px solid #50764b;outline-offset:3px}
+html[data-theme='stardew'] button[aria-pressed=true]:not(.tarot-card){color:#3d5035;background:#dce5ad;border-color:#4e7945!important}
+@media(max-width:720px){
+ html[data-theme='stardew'] .hero{padding:24px 16px 30px;margin-bottom:22px;min-height:215px}
+ html[data-theme='stardew'] .hero-copy{max-width:100%}
+ html[data-theme='stardew'] .hero-art{inset:0;opacity:.85;width:100%;height:100%}
+ html[data-theme='stardew'] .hero p{font-size:14px;max-width:90%}
+ html[data-theme='stardew'] .mode-grid{gap:13px}
+ html[data-theme='stardew'] .mode-card{padding:16px 15px}
+ html[data-theme='stardew'] .brand{min-width:0}
+ html[data-theme='stardew'] .panel{padding:15px}
+}
+html[data-theme='stardew'] .mode-card .mode-art{top:15px;right:18px}
+html[data-theme='stardew'] .mode-card h2,
+html[data-theme='stardew'] .mode-card p{position:relative;z-index:2;padding-right:88px}
+html[data-theme='stardew'] .mode-card p{min-height:44px}
+html[data-theme='stardew'] .hero-copy p{text-shadow:0 0 2px #fff4d8,0 1px #fff4d8}
+@media(max-width:720px){
+ html[data-theme='stardew'] .mode-card .mode-art{top:20px;right:15px;width:51px;height:51px}
+ html[data-theme='stardew'] .mode-card h2,
+ html[data-theme='stardew'] .mode-card p{padding-right:65px}
+ html[data-theme='stardew'] .mode-card p{min-height:0}
+ html[data-theme='stardew'] .mode-glyph{font-size:30px}
+ html[data-theme='stardew'] .hero:after{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(90deg,#f7edce91 0%,#f7edce70 46%,#f7edce00 90%)}
+}
+
+/* V2 — village signage and layered timber edges; keep copy off the illustrations. */
+html[data-theme='stardew'] .hero{border:2px solid #456142;box-shadow:0 4px 0 #385038,inset 0 0 0 2px #d3dfaa}
+html[data-theme='stardew'] .hero-copy{position:relative;z-index:2;max-width:58%;}
+html[data-theme='stardew'] .hero-copy p{text-shadow:none;color:#382e24;}
+html[data-theme='stardew'] .mode-card{border-width:2px;box-shadow:0 4px 0 #765238,inset 0 0 0 2px #e9c38c;}
+html[data-theme='stardew'] .mode-card .mode-art{border:1px solid #9b743e;box-shadow:inset 0 0 0 2px #f2d8a3,0 2px 0 #9b743e;}
+html[data-theme='stardew'] .mode-card p{padding-right:96px;}
+@media(max-width:720px){html[data-theme='stardew'] .hero-copy{max-width:85%}html[data-theme='stardew'] .hero:after{background:linear-gradient(90deg,#f7edcef5 0%,#f7edcee8 49%,#f7edce34 81%,#f7edce00 100%)}html[data-theme='stardew'] .mode-card p{padding-right:73px}}
+
+/* V3: original high-detail raster scene under the hand-written geometric card border. */
+html[data-theme='stardew'] .hero{
+  min-height:355px;
+  background:#f6e0b8;
+  box-shadow:inset 0 0 0 2px #ecd5a0,0 4px 0 #765238;
+  border-color:#7c5835;
+}
+html[data-theme='stardew'] .hero-copy{max-width:51%;text-shadow:0 1px #fff4de}
+html[data-theme='stardew'] .hero-copy h1{color:#42271c}
+html[data-theme='stardew'] .hero-copy p{color:#503827;text-shadow:0 0 5px #fff1d6,0 1px #ffefcd}
+html[data-theme='stardew'] .hero-art{z-index:-1;opacity:1}
+html[data-theme='stardew'] .hero-art svg image,
+html[data-theme='stardew'] .tarot-card svg image{image-rendering:auto}
+@media(max-width:720px){
+ html[data-theme='stardew'] .hero{min-height:275px;padding:30px 15px}
+ html[data-theme='stardew'] .hero-copy{max-width:86%}
+ html[data-theme='stardew'] .hero:after{background:linear-gradient(90deg,#f8e5bff6 0%,#f8e5bfca 45%,#f8e5bf48 71%,#f8e5bf00 100%)}
+}
+
+/* Material kit: original alpha artwork, not Unicode stand-ins or gradients. */
+html[data-theme='stardew'] .brand-mark{
+  border:0;background:transparent url('/assets/stardew/ui-seal.png') center/contain no-repeat;
+  box-shadow:none;color:transparent;min-width:44px;height:44px;
+}
+html[data-theme='stardew'] .mode-card .mode-art,
+html[data-theme='stardew'] .mode-card.mode-b .mode-art{
+  width:92px;height:92px;top:16px;right:16px;background-color:transparent;
+  border:0;box-shadow:none;border-radius:0;background-repeat:no-repeat;background-position:center;background-size:contain;
+}
+html[data-theme='stardew'] .mode-a .mode-art{background-image:url('/assets/stardew/ui-cards.png')}
+html[data-theme='stardew'] .mode-b .mode-art{background-image:url('/assets/stardew/ui-letter.png')}
+html[data-theme='stardew'] .mode-art .mode-glyph,
+html[data-theme='stardew'] .mode-art .mode-stars{visibility:hidden}
+html[data-theme='stardew'] .mode-card h2,
+html[data-theme='stardew'] .mode-card p{padding-right:115px}
+html[data-theme='stardew'] .btn.primary{
+  border:0;background-color:transparent;background-image:url('/assets/stardew/ui-button.png');background-position:center;
+  background-size:100% 100%;background-repeat:no-repeat;color:#3d251e;box-shadow:none;
+  text-shadow:0 1px #fce2af;min-height:58px;padding:10px 33px;font-weight:800;
+}
+html[data-theme='stardew'] .btn.primary:active{transform:translateY(2px)}
+html[data-theme='stardew'] .btn.primary:disabled{opacity:.48;filter:saturate(.4)}
+html[data-theme='stardew'] .card-pack,
+html[data-theme='stardew'] .pack-cover,
+html[data-theme='stardew'] .pack-art{background:transparent url('/assets/stardew/ui-pack.png') center/contain no-repeat}
+html[data-theme='stardew'] .result-card.reflection{position:relative}
+html[data-theme='stardew'] .result-card.reflection::after{
+ content:'';position:absolute;right:6px;bottom:5px;width:48px;height:48px;
+ background:url('/assets/stardew/ui-seal.png') center/contain no-repeat;opacity:.22;pointer-events:none;
+}
+html[data-theme='stardew'] .reveal-grid .is-revealed{border-color:#543521;box-shadow:0 0 0 2px #c39149,0 3px 0 #77532e}
+@media(max-width:720px){
+ html[data-theme='stardew'] .brand-mark{min-width:35px;height:35px}
+ html[data-theme='stardew'] .mode-card .mode-art,
+ html[data-theme='stardew'] .mode-card.mode-b .mode-art{width:63px;height:63px;top:18px;right:12px}
+ html[data-theme='stardew'] .mode-card h2,
+ html[data-theme='stardew'] .mode-card p{padding-right:75px}
+ html[data-theme='stardew'] .btn.primary{min-height:52px;padding:9px 23px}
+}
+/* Keep the generated ornamental button readable on narrow action rows. */
+html[data-theme='stardew'] .actions .btn.primary,
+html[data-theme='stardew'] .composer .btn.primary{min-width:172px;min-height:56px;padding-inline:40px;font-size:13px}
+html[data-theme='stardew'] .catalog-banner{
+  background:#fce7b7;position:relative;border:2px solid #916942;
+  box-shadow:inset 0 0 0 2px #fff2cf,0 4px 0 #9c7248;padding:22px 24px;
+}
+html[data-theme='stardew'] .catalog-banner-copy{max-width:min(65%,490px)}
+html[data-theme='stardew'] .catalog-banner::after{
+  content:'';position:absolute;right:8px;bottom:10px;width:66px;height:70px;
+  background:url('/assets/stardew/ui-chest.png') center/contain no-repeat;opacity:.7;pointer-events:none;
+}
+html[data-theme='stardew'] .catalog-card{background:#fff0cc;border:2px solid #b68a52;box-shadow:0 2px #d7b277;border-radius:3px;color:#3d251e}
+html[data-theme='stardew'] .catalog-card.is-collected{border-color:#64804c}
+@media(max-width:720px){
+ html[data-theme='stardew'] .actions .btn.primary,
+ html[data-theme='stardew'] .composer .btn.primary{min-width:158px;padding-inline:30px}
+ html[data-theme='stardew'] .catalog-banner{padding:16px}
+ html[data-theme='stardew'] .catalog-banner-copy{max-width:100%}
+}
+
+/* Independent V3 art review: hierarchy, readable actions and story labels. */
+html[data-theme='stardew'] .mode-card .mode-link{
+ display:flex;min-height:45px;align-items:center;padding:8px 12px;
+ background:#34543b;color:#fcf0cc;border:2px solid #243f2b;
+ box-shadow:inset 0 0 0 1px #a6b878,0 2px 0 #6a462d;
+ text-shadow:none;font-weight:800;letter-spacing:.04em;
+}
+html[data-theme='stardew'] .mode-card p{padding-right:98px}
+html[data-theme='stardew'] .btn.primary,
+html[data-theme='stardew'] .actions .btn.primary,
+html[data-theme='stardew'] .composer .btn.primary{
+ background-color:#6a472c;
+ background-image:linear-gradient(#f6d997,#f6d997);
+ background-size:calc(100% - 10px) calc(100% - 10px);
+ background-repeat:no-repeat;background-position:center;
+ border:2px solid #6a472c;
+ box-shadow:inset 0 0 0 2px #d3a557,0 3px 0 #503720;
+ color:#382618;text-shadow:none;font-weight:850;
+ padding:10px 16px;min-height:46px;
+}
+html[data-theme='stardew'] .btn.primary:hover{background-color:#395640;border-color:#395640;box-shadow:inset 0 0 0 2px #d5bd7e,0 3px 0 #31432b}
+html[data-theme='stardew'] .btn.primary:disabled{
+ opacity:1;background-color:#a39072;
+ background-image:linear-gradient(#e6d6b8,#e6d6b8);
+ color:#715d45;border-color:#8b7556;box-shadow:inset 0 0 0 2px #d4bc95;
+}
+html[data-theme='stardew'] .catalog-banner-side{
+ width:100%;min-width:0;padding-right:60px;box-sizing:border-box;
+}
+html[data-theme='stardew'] .catalog-progress progress{display:block;width:100%;height:7px;appearance:none;border:1px solid #9b774e;background:#e0c28d}
+html[data-theme='stardew'] .catalog-progress progress::-webkit-progress-bar{background:#e0c28d}
+html[data-theme='stardew'] .catalog-progress progress::-webkit-progress-value{background:#456a44}
+html[data-theme='stardew'] .catalog-progress progress::-moz-progress-bar{background:#456a44}
+html[data-theme='stardew'] .result-panel .card-reading{
+ border-top:3px solid #8c633f;
+}
+@media(max-width:720px){
+ html[data-theme='stardew'] .hero{min-height:242px;padding:25px 15px}
+ html[data-theme='stardew'] .hero-copy{max-width:85%}
+ html[data-theme='stardew'] .hero:after{background:linear-gradient(90deg,#f8e5bff9 0%,#f8e5bfeb 49%,#f8e5bf6b 74%,#f8e5bf00 100%)}
+ html[data-theme='stardew'] .mode-card p{padding-right:69px}
+ html[data-theme='stardew'] .mode-card .mode-link{margin-top:8px}
+ html[data-theme='stardew'] .mode-card .mode-meta{font-size:11px;color:#604329}
+ html[data-theme='stardew'] .catalog-banner::after{width:58px;height:61px}
+ html[data-theme='stardew'] .result-panel .card-reading .tarot-card{width:100px;float:left;margin:0 11px 8px 0}
+ html[data-theme='stardew'] .result-panel .card-reading .reading-triad{clear:both}
+}
+
+/* Desktop catalogue banner: reserve real space for copy and progress, never
+   allow width:100% on the second flex child to collapse the first into a column. */
+html[data-theme='stardew'] .catalog-banner{
+ display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+ gap:24px;align-items:center;
+}
+html[data-theme='stardew'] .catalog-banner-copy{max-width:none;min-width:0;width:auto}
+html[data-theme='stardew'] .catalog-banner-side{width:auto;min-width:0;padding-right:0}
+@media(max-width:720px){
+ html[data-theme='stardew'] .catalog-banner{grid-template-columns:minmax(0,1fr);gap:12px}
+}

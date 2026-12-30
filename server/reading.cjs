@@ -1,6 +1,7 @@
 'use strict';
 const {retrieve}=require('./knowledge.cjs');
 const {chart}=require('./chart.cjs');
+const poetic=require('../data/poetic-readings.json');
 const modelKey=()=>process.env.TAROT_API_KEY||process.env.OPENAI_API_KEY||'';
 const modelName=()=>process.env.TAROT_MODEL||process.env.OPENAI_MODEL||'';
 const configured=()=>Boolean(modelKey()&&modelName());
@@ -11,8 +12,8 @@ const topics={
  self:{name:'自我探索',view:'不妨先从最近让你难受或轻松的一件小事看起，不急着给自己下结论。',action:'回想这周最累的一天，看看是事情太多、缺少休息，还是有句话一直没有说出口。挑一件能稍微缓解它的事做做看。',ask:'最近有什么事让你想停下来，或者特别希望被理解？'}
 };
 const skills={
- A:{id:'quick_read_v1',name:'灵感指引',style:'简短、结论先行，每张牌1句，总结与1个可选反思。'},
- B:{id:'deep_consult_v1',name:'专属咨询',style:'理解语境、克制而温柔，逐张解释牌位如何关联用户信息，解释牌间关系，再给不强制的现实建议。不得臆测未提供的信息。'}
+ A:{id:'quick_read_v1',name:'灵感指引',style:'简洁，每张牌分别给一句可感知的意象、一句开放问题、一个可选小行动。'},
+ B:{id:'deep_consult_v1',name:'专属咨询',style:'克制而温柔，以三段式逐张解释牌位如何关联用户信息，考虑牌间联系，再给一个不强制的现实建议。不得臆测未提供的信息。'}
 };
 function topicFor(q){
  if(/暧昧|前任|复合|恋爱|感情|伴侣|婚|桃花|关系|正缘|爱情|喜欢我|他想|她想|男朋友|女朋友/.test(q))return 'relationship';
@@ -39,11 +40,11 @@ function buildRules(session,mode){
  const c=session.draw.cards;
  const cardReadings=c.map(item=>{
   const k=retrieve(item.id,item.orientation,topic);
-  const subject=k.context[topic]||k.context.self;
-  const theme=k.keywords.join('、');
-  const short=k.orientation==='reversed'? `传统逆位含义：${theme}。关于${subject}，可以看看是哪里卡住了。` : `传统正位含义：${theme}。它与你要看的「${subject}」相关。`;
-  const prompt=k.orientation==='reversed'? `问问自己：${theme}里，有哪一点真的发生过？` : `问问自己：最近有没有一件事，与「${theme}」有些像？`;
-  return {id:item.id,name:item.name,orientation:item.orientation,slot:item.slot,text:mode==='A'?short:`${short} ${prompt}`};
+  const verse=poetic[item.id]?.[item.orientation];
+  if(!verse)throw new Error('缺少完整正逆位解读：'+item.id);
+  return {id:item.id,name:item.name,orientation:item.orientation,slot:item.slot,
+    image:verse.image,projection:verse.projection,action:verse.action,
+    text:[verse.image,verse.projection,verse.action].join('\n')};
  });
  const first=c[0],last=c.at(-1);
  const picked=Array.from(new Set(c.map(i=>i.suit)));
@@ -70,18 +71,18 @@ function textOK(x,max=2000){return typeof x==='string'&&x.trim().length>0&&x.len
 function validateReading(result,expected){
  if(!result||!['opening','overall','synthesis','reflection'].every(k=>textOK(result[k])))return false;
  if(!Array.isArray(result.cardReadings)||result.cardReadings.length!==expected.length||!Array.isArray(result.followups)||result.followups.length>4||!result.followups.every(x=>textOK(x,250)))return false;
- return result.cardReadings.every((entry,i)=>entry&&['id','name','orientation','slot'].every(k=>entry[k]===expected[i][k])&&textOK(entry.text));
+ return result.cardReadings.every((entry,i)=>entry&&['id','name','orientation','slot'].every(k=>entry[k]===expected[i][k])&&['image','projection','action'].every(k=>textOK(entry[k],500)));
 }
 async function generate(session,mode){
  const fallback=buildRules(session,mode);
  if(!configured())return fallback;
- const knowledge=session.draw.cards.map(item=>({id:item.id,name:item.name,orientation:item.orientation,slot:item.slot,...Object.fromEntries(Object.entries(retrieve(item.id,item.orientation,session.topic)).filter(([k])=>['keywords','guidance','symbol','source','version'].includes(k)))}));
+ const knowledge=session.draw.cards.map(item=>({id:item.id,name:item.name,orientation:item.orientation,slot:item.slot,...Object.fromEntries(Object.entries(retrieve(item.id,item.orientation,session.topic)).filter(([k])=>['keywords','guidance','symbol','source','version'].includes(k))),poetic:poetic[item.id][item.orientation]}));
  const payload={question:session.question,context:session.clarification||'',topic:session.topic,cards:knowledge,chart:fallback.chart?.available?{sunSign:fallback.chart.sunSign,sunTheme:fallback.chart.sunTheme,bazi:fallback.chart.bazi}:null};
  for(let i=0;i<2;i++){
   try{
-   const result=await completion([{role:'system',content:safetyPrompt+' '+skills[mode].style+' JSON字段：opening,overall,cardReadings:[{id,name,orientation,slot,text}],synthesis,reflection,followups:[string]。保留 cards 中已提供的四个固定字段与顺序，不发明命盘。'}, {role:'user',content:JSON.stringify(payload)}]);
+   const result=await completion([{role:'system',content:safetyPrompt+' '+skills[mode].style+' 每张牌按三段明确输出：image（牌面或传统象征的具体意象）、projection（贴合牌位与已知问题的开放式心理投射问题，不能断言用户心理）、action（安全、可选择、能做到的现实小行动）。不将隐喻说成事实，不编造牌面细节。用户提供的事实可以纳入问句和行动。JSON字段：opening,overall,cardReadings:[{id,name,orientation,slot,image,projection,action,text}],synthesis,reflection,followups:[string]。保留 cards 中已提供的四个固定字段与顺序，不发明命盘。'}, {role:'user',content:JSON.stringify(payload)}]);
    if(!validateReading(result,session.draw.cards))continue;
-   return {...fallback,opening:result.opening,overall:result.overall,cardReadings:result.cardReadings,synthesis:result.synthesis,reflection:result.reflection,followups:result.followups,engine:'llm',engineLabel:'AI 个性化解读'};
+   return {...fallback,opening:result.opening,overall:result.overall,cardReadings:result.cardReadings.map((entry,i)=>{const fields=['image','projection','action'];const three=Object.fromEntries(fields.map(k=>[k,entry[k]]));return {...entry,...three,text:fields.map(k=>three[k]).join('\n')};}),synthesis:result.synthesis,reflection:result.reflection,followups:result.followups,engine:'llm',engineLabel:'AI 个性化解读'};
   }catch{/* recovery must retain locked draw */}
  }
  return {...fallback,engineLabel:'模型暂不可用 · 规则基础解读',fallback:true};

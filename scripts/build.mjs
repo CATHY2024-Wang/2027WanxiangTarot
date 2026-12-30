@@ -1,0 +1,12 @@
+import {readFile, readdir} from 'node:fs/promises';
+import {spawnSync} from 'node:child_process';
+import assert from 'node:assert/strict';
+const root=new URL('../',import.meta.url);
+const themes=['stardew','mucha','woodcut','riso','animation'];
+const scan=async d=>{const out=[];for(const f of await readdir(new URL(d+'/',root),{withFileTypes:true})){const name=d+'/'+f.name;if(f.isDirectory())out.push(...await scan(name));else if(/\.(?:js|mjs|cjs)$/.test(f.name))out.push(name);}return out;};
+for(const file of ['server.js',...await scan('public'),...await scan('src'),...await scan('scripts')]){const r=spawnSync(process.execPath,['--check',file],{stdio:'inherit'});assert.equal(r.status,0,`语法检查失败 ${file}`);}
+const rows=(await readFile(new URL('data/cards.txt',root),'utf8')).split('\n').filter(v=>v.trim()&&!v.startsWith('#')).map(v=>{const [id,name,english,symbol]=v.split('|'),[suit,rank]=id.split('_');return {id,name,english,symbol,suit:suit.toLowerCase(),rank,orientation:'upright'};});assert.equal(rows.length,78);
+// Compare geometry with labels and generated instance IDs removed; changing text alone is not a new drawing.
+const geometry=s=>s.replace(/<(?:text|title|desc|metadata)\b[^>]*>[\s\S]*?<\/(?:text|title|desc|metadata)\s*>/gi,'').replace(/\b(?:id|aria-label|data-card)="[^"]*"/g,'').replace(/url\(#[^)]+\)/g,'url(#id)').replace(/href="#[^"]+"/g,'href="#id"').replace(/\s+/g,' ');
+for(const theme of themes){const file=`src/components/CardBacks/${theme}.js`;const css=`src/styles/themes/${theme}.css`;const code=await readFile(new URL(file,root),'utf8');const styles=await readFile(new URL(css,root),'utf8');assert.ok(styles.includes(`data-theme`)&&styles.includes(theme),`${theme} scoped CSS`);assert.ok(code.split('\n').length>=100,`${theme} SVG source lines`);const m=await import(new URL(file,root));const back=m.renderBack();assert.ok(/<svg\b/.test(back)&&/<\/svg>/.test(back),theme);assert.ok(back.split('\n').filter(x=>x.trim()).length>=100,`${theme} emitted SVG must contain 100+ nonempty lines`);assert.ok(/<(?:svg|img)\b/.test(m.renderHero()),`${theme} hero`);const faces=rows.map(card=>m.renderFront(card));assert.equal(new Set(faces.map(geometry)).size,78,`${theme} distinct face geometry`);for(const s of faces)assert.ok(/<svg\b/.test(s)&&/<\/svg>/.test(s)&&!/\b(?:undefined|NaN|Infinity)\b/.test(s),`${theme} invalid face`);console.log(theme,`${back.split('\n').filter(x=>x.trim()).length} SVG lines, 78 faces`);}
+console.log('Build validation complete (native ES modules).');
